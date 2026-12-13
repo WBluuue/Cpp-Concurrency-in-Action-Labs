@@ -1,3 +1,4 @@
+#include <array>
 #include <cstddef>
 #include <exception>
 #include <iostream>
@@ -239,6 +240,151 @@ void test_pop_when_empty()
     CHECK(received==10);
     CHECK(queue.empty());
 }
+
+constexpr std::size_t close_worker_count=4;
+
+template<typename Work>
+auto start_close_workers(Work work)
+{
+    std::array<std::jthread,close_worker_count> workers;
+    for(std::size_t i=0;i<workers.size();++i)
+        workers[i]=std::jthread(work,i);
+    return workers;
+}
+
+void test_close_empty()
+{
+    BoundedBlockingQueue<int> queue(1);
+    std::latch ready(close_worker_count);
+    std::array<bool,close_worker_count> returned_empty{};
+    auto consumers=start_close_workers([&](std::size_t i)
+    {
+        ready.count_down();
+        returned_empty[i]=!queue.wait_and_pop();
+    });
+
+    ready.wait();
+    queue.close();
+    for(auto& consumer:consumers)
+        consumer.join();
+
+    for(bool empty:returned_empty)
+        CHECK(empty);
+    CHECK(queue.is_closed());
+    CHECK(queue.empty());
+}
+
+void test_close_full()
+{
+    BoundedBlockingQueue<int> queue(1);
+    CHECK(queue.push(10));
+
+    std::latch ready(close_worker_count);
+    std::array<bool,close_worker_count> rejected{};
+    auto producers=start_close_workers([&](std::size_t i)
+    {
+        ready.count_down();
+        rejected[i]=!queue.push(20);
+    });
+
+    ready.wait();
+    queue.close();
+    for(auto& producer:producers)
+        producer.join();
+
+    for(bool failed:rejected)
+        CHECK(failed);
+    CHECK(queue.is_closed());
+    CHECK(queue.size()==1);
+    CHECK(queue.try_pop()==10);
+    CHECK(queue.empty());
+}
+
+void test_close_draining()
+{
+    constexpr int count=32;
+    BoundedBlockingQueue<int> queue(count);
+    for(int value=0;value<count;++value)
+        CHECK(queue.push(value));
+    queue.close();
+
+    std::latch start(close_worker_count);
+    std::array<std::vector<int>,close_worker_count> received;
+    auto consumers=start_close_workers([&](std::size_t i)
+    {
+        start.arrive_and_wait();
+        while(auto value=queue.wait_and_pop())
+            received[i].push_back(*value);
+    });
+    for(auto& consumer:consumers)
+        consumer.join();
+
+    std::array<int,count> occurrences{};
+    for(const auto& values:received)
+    {
+        for(int value:values)
+        {
+            CHECK(value>=0 && value<count);
+            ++occurrences[value];
+        }
+    }
+    for(int occurrence:occurrences)
+        CHECK(occurrence==1);
+    CHECK(queue.is_closed());
+    CHECK(queue.empty());
+}
+
+void test_concurrent_close()
+{
+    BoundedBlockingQueue<int> queue(3);
+    CHECK(queue.push(10));
+    CHECK(queue.push(20));
+
+    std::latch start(close_worker_count);
+    std::array<bool,close_worker_count> closed{};
+    auto workers=start_close_workers([&](std::size_t i)
+    {
+        start.arrive_and_wait();
+        queue.close();
+        closed[i]=queue.is_closed();
+    });
+    for(auto& worker:workers)
+        worker.join();
+
+    for(bool observed_closed:closed)
+        CHECK(observed_closed);
+    CHECK(queue.is_closed());
+    CHECK(!queue.push(30));
+    CHECK(!queue.try_push(40));
+    CHECK(queue.size()==2);
+    CHECK(queue.try_pop()==10);
+    CHECK(queue.try_pop()==20);
+    CHECK(queue.empty());
+}
+
+void test_ownership_on_close()
+{
+    BoundedBlockingQueue<std::unique_ptr<int>> queue(1);
+    CHECK(queue.push(std::make_unique<int>(10)));
+    auto pending=std::make_unique<int>(20);
+    const int* original=pending.get();
+
+    std::latch ready(1);
+    bool rejected=false;
+    std::jthread producer([&]
+    {
+        ready.count_down();
+        rejected=!queue.push(std::move(pending));
+    });
+
+    ready.wait();
+    queue.close();
+    producer.join();
+
+    CHECK(rejected);
+    CHECK(pending.get()==original);
+    CHECK(*pending==20);
+}
 }
 
 int main()
@@ -271,6 +417,11 @@ int main()
         }
         run("Push on full queue",test_push_when_full);
         run("Pop on empty queue",test_pop_when_empty);
+        run("Close Empty",test_close_empty);
+        run("Close Full",test_close_full);
+        run("Close Draining",test_close_draining);
+        run("Concurrent Close",test_concurrent_close);
+        run("Ownership on Close",test_ownership_on_close);
     }
     catch(const std::exception& error)
     {
