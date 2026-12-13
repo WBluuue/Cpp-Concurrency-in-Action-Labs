@@ -6,7 +6,7 @@ if (($# > 1)); then
     exit 1
 fi
 
-repo_root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)
+repo_root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)
 output_root=${1:-"$repo_root/build/lab02-benchmark"}
 mkdir -p -- "$output_root"
 result_dir=$(mktemp -d "$(cd -- "$output_root" && pwd)/run.XXXXXX")

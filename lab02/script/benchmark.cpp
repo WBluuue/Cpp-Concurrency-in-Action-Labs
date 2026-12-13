@@ -16,6 +16,7 @@
 #include <vector>
 
 #include "bounded_blocking_queue.hpp"
+#include "semaphore_blocking_queue.hpp"
 
 namespace
 {
@@ -46,12 +47,14 @@ std::chrono::nanoseconds process_cpu_time()
     return std::chrono::seconds(now.tv_sec)+std::chrono::nanoseconds(now.tv_nsec);
 }
 
-void benchmark(std::size_t producers,std::size_t consumers,std::size_t capacity,u64 total)
+template<typename Queue>
+void benchmark(std::string_view implementation,std::size_t producers,std::size_t consumers,
+               std::size_t capacity,u64 total)
 {
     const u64 per_producer=total/producers;
     const u64 per_consumer=total/consumers;
     const auto worker_count=static_cast<std::ptrdiff_t>(producers+consumers);
-    BoundedBlockingQueue<u64> queue(capacity);
+    Queue queue(capacity);
     std::latch ready(worker_count),start(1),done(worker_count);
     std::vector<u64> produced(producers);
     std::vector<ConsumerResult> consumed(consumers);
@@ -155,7 +158,7 @@ void benchmark(std::size_t producers,std::size_t consumers,std::size_t capacity,
     std::cout<<"implementation,producers,consumers,capacity,total_items,wall_time_ms,"
                "cpu_time_ms,throughput_items_per_sec,average_cpu_cores\n"
              <<std::fixed<<std::setprecision(6)
-             <<"cv_queue,"<<producers<<','<<consumers<<','<<capacity<<','<<total<<','
+             <<implementation<<','<<producers<<','<<consumers<<','<<capacity<<','<<total<<','
              <<wall_seconds*1000<<','<<cpu_seconds*1000<<','<<popped/wall_seconds<<','
              <<cpu_seconds/wall_seconds<<'\n';
 }
@@ -165,8 +168,9 @@ int main(int argc,char** argv)
 {
     try
     {
-        if(argc!=5)
-            throw std::invalid_argument("usage: bench <producers> <consumers> <capacity> <total_items>");
+        if(argc!=5&&argc!=6)
+            throw std::invalid_argument(
+                "usage: bench <producers> <consumers> <capacity> <total_items> [cv_queue|semaphore_queue]");
 
         const auto producers=parse_positive<std::size_t>(argv[1],"producers");
         const auto consumers=parse_positive<std::size_t>(argv[2],"consumers");
@@ -178,7 +182,13 @@ int main(int argc,char** argv)
         if(total%producers!=0||total%consumers!=0)
             throw std::invalid_argument("total_items must be divisible by producers and consumers");
 
-        benchmark(producers,consumers,capacity,total);
+        const std::string_view implementation=argc==6 ? argv[5] : "cv_queue";
+        if(implementation=="cv_queue")
+            benchmark<BoundedBlockingQueue<u64>>(implementation,producers,consumers,capacity,total);
+        else if(implementation=="semaphore_queue")
+            benchmark<SemaphoreBlockingQueue<u64>>(implementation,producers,consumers,capacity,total);
+        else
+            throw std::invalid_argument("unknown queue implementation");
     }
     catch(const std::exception& error)
     {

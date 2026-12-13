@@ -1,4 +1,3 @@
-#include <algorithm>
 #include <array>
 #include <cstddef>
 #include <exception>
@@ -14,18 +13,10 @@
 #include <vector>
 
 #include "bounded_blocking_queue.hpp"
+#include "queue_test_checks.hpp"
 
 namespace
 {
-void check(bool condition,const char* expression,int line)
-{
-    if(!condition)
-        throw std::runtime_error(std::string(__FILE__)+":"+std::to_string(line)+
-                                 " check failed: "+expression);
-}
-
-#define CHECK(condition) check(static_cast<bool>(condition),#condition,__LINE__)
-
 void test_constructor()
 {
     bool rejected_zero=false;
@@ -390,7 +381,6 @@ void test_ownership_on_close()
 void test_concurrent(std::size_t producer_count,std::size_t consumer_count,
                      std::size_t capacity,std::size_t count)
 {
-    const auto total=producer_count*count;
     BoundedBlockingQueue<std::size_t> queue(capacity);
     std::latch start(static_cast<std::ptrdiff_t>(producer_count+consumer_count));
     std::vector<std::size_t> produced(producer_count);
@@ -430,52 +420,7 @@ void test_concurrent(std::size_t producer_count,std::size_t consumer_count,
     for(auto& consumer:consumers)
         consumer.join();
 
-    for(std::size_t id=0;id<produced.size();++id)
-    {
-        if(produced[id]!=count)
-            throw std::runtime_error("Producer "+std::to_string(id)+
-                                     " could not enqueue value "+std::to_string(id*count+produced[id]));
-    }
-
-    std::vector<unsigned char> seen(total);
-    std::size_t consumed_count=0;
-    for(std::size_t id=0;id<consumed.size();++id)
-    {
-        for(auto value:consumed[id])
-        {
-            if(value>=total)
-                throw std::runtime_error("Consumer "+std::to_string(id)+
-                                         " returned out-of-range value "+std::to_string(value));
-            if(seen[value])
-                throw std::runtime_error("Duplicate value "+std::to_string(value)+
-                                         " in consumer "+std::to_string(id)+" results");
-            seen[value]=1;
-            ++consumed_count;
-        }
-    }
-    if(consumed_count!=total)
-    {
-        const auto missing=std::find(seen.cbegin(),seen.cend(),0)-seen.cbegin();
-        throw std::runtime_error("Consumed "+std::to_string(consumed_count)+
-                                 " of "+std::to_string(total)+" values, first missing value "+
-                                 std::to_string(missing));
-    }
-
-    // With one consumer, its result order is the dequeue order.
-    if(consumer_count==1)
-    {
-        std::vector<std::size_t> next_offset(producer_count);
-        for(auto value:consumed.front())
-        {
-            const auto id=value/count;
-            const auto expected=id*count+next_offset[id];
-            if(value!=expected)
-                throw std::runtime_error("Producer "+std::to_string(id)+
-                                         " FIFO mismatch, expected "+std::to_string(expected)+
-                                         ", got "+std::to_string(value));
-            ++next_offset[id];
-        }
-    }
+    queue_tests::verify_transfers(produced,consumed,count);
     CHECK(queue.empty());
     CHECK(queue.is_closed());
 }

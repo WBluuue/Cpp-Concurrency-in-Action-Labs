@@ -1,0 +1,21 @@
+Lab02 correctness results
+
+Original record: build/lab02-final/checks.ITgUF1
+Release verification: build/lab02-release/checks.u3Is0J
+Release record written UTC: 2026-12-13T10:06:51.187199+00:00
+
+C++20, -Wall -Wextra -Wpedantic -pthread.
+Regular and NDEBUG: -O2 -g, timeout 120s, plus -DNDEBUG for NDEBUG.
+TSan: -O1 -g -fsanitize=thread -fno-omit-frame-pointer,
+      TSAN_OPTIONS=halt_on_error=1, timeout 180s.
+
+Suite       Build    Original  Release  Release exit
+cv          regular   39/39     39/39    0
+cv          NDEBUG    39/39     39/39    0
+cv          TSan      39/39     39/39    0
+semaphore   regular   12/12     12/12    0
+semaphore   NDEBUG    12/12     12/12    0
+semaphore   TSan      12/12     12/12    0
+
+No ThreadSanitizer data race reports or timeouts in these runs.
+The paths above refer to the original local build logs.

@@ -1,0 +1,187 @@
+legacy hardware:
+  branch-instructions
+       [Retired branch instructions [This event is an alias of branches].
+        Unit: cpu_atom]
+        cpu_atom/event=0xc4/
+  branch-misses
+       [Mispredicted branch instructions. Unit: cpu_atom]
+        cpu_atom/event=0xc5/
+  branches
+       [Retired branch instructions [This event is an alias of
+        branch-instructions]. Unit: cpu_atom]
+        cpu_atom/legacy-hardware-config=4/
+  bus-cycles
+       [Bus cycles,which can be different from total cycles. Unit: cpu_atom]
+        cpu_atom/event=0x3c,umask=0x01/
+  cache-misses
+       [Cache misses. Usually this indicates Last Level Cache misses; this is
+        intended to be used in conjunction with the
+        PERF_COUNT_HW_CACHE_REFERENCES event to calculate cache miss rates.
+        Unit: cpu_atom]
+        cpu_atom/event=0x2e,umask=0x41/
+  cache-references
+       [Cache accesses. Usually this indicates Last Level Cache accesses but
+        this may vary depending on your CPU. This may include prefetches and
+        coherency messages; again this depends on the design of your CPU.
+        Unit: cpu_atom]
+        cpu_atom/event=0x2e,umask=0x4f/
+  cpu-cycles
+       [Total cycles. Be wary of what happens during CPU frequency scaling
+        [This event is an alias of cycles]. Unit: cpu_atom]
+        cpu_atom/event=0x3c/
+  cycles
+       [Total cycles. Be wary of what happens during CPU frequency scaling
+        [This event is an alias of cpu-cycles]. Unit: cpu_atom]
+        cpu_atom/legacy-hardware-config=0/
+  instructions
+       [Retired instructions. Be careful,these can be affected by various
+        issues,most notably hardware interrupt counts. Unit: cpu_atom]
+        cpu_atom/event=0xc0/
+  ref-cycles
+       [Total cycles; not affected by CPU frequency scaling. Unit: cpu_atom]
+        cpu_atom/event=0x3c,umask=0x01/
+  branch-instructions
+       [Retired branch instructions [This event is an alias of branches].
+        Unit: cpu_core]
+        cpu_core/event=0xc4/
+  branch-misses
+       [Mispredicted branch instructions. Unit: cpu_core]
+        cpu_core/event=0xc5/
+  branches
+       [Retired branch instructions [This event is an alias of
+        branch-instructions]. Unit: cpu_core]
+        cpu_core/legacy-hardware-config=4/
+  bus-cycles
+       [Bus cycles,which can be different from total cycles. Unit: cpu_core]
+        cpu_core/event=0x3c,umask=0x01/
+  cache-misses
+       [Cache misses. Usually this indicates Last Level Cache misses; this is
+        intended to be used in conjunction with the
+        PERF_COUNT_HW_CACHE_REFERENCES event to calculate cache miss rates.
+        Unit: cpu_core]
+        cpu_core/event=0x2e,umask=0x41/
+  cache-references
+       [Cache accesses. Usually this indicates Last Level Cache accesses but
+        this may vary depending on your CPU. This may include prefetches and
+        coherency messages; again this depends on the design of your CPU.
+        Unit: cpu_core]
+        cpu_core/event=0x2e,umask=0x4f/
+  cpu-cycles
+       [Total cycles. Be wary of what happens during CPU frequency scaling
+        [This event is an alias of cycles]. Unit: cpu_core]
+        cpu_core/event=0x3c/
+  cycles
+       [Total cycles. Be wary of what happens during CPU frequency scaling
+        [This event is an alias of cpu-cycles]. Unit: cpu_core]
+        cpu_core/legacy-hardware-config=0/
+  instructions
+       [Retired instructions. Be careful,these can be affected by various
+        issues,most notably hardware interrupt counts. Unit: cpu_core]
+        cpu_core/event=0xc0/
+  ref-cycles
+       [Total cycles; not affected by CPU frequency scaling. Unit: cpu_core]
+        cpu_core/event=0x3c,umask=0x01/
+
+software:
+  alignment-faults
+       [Number of kernel handled memory alignment faults. Unit: software]
+        software/config=7/
+  bpf-output
+       [An event used by BPF programs to write to the perf ring buffer. Unit:
+        software]
+        software/config=0xa/
+  cgroup-switches
+       [Number of context switches to a task in a different cgroup. Unit:
+        software]
+        software/config=0xb/
+  context-switches
+       [Number of context switches [This event is an alias of cs]. Unit:
+        software]
+        software/config=3/
+  cpu-clock
+       [Per-CPU high-resolution timer based event. Unit: software]
+        software/config=0/
+  cpu-migrations
+       [Number of times a process has migrated to a new CPU [This event is an
+        alias of migrations]. Unit: software]
+        software/config=4/
+  cs
+       [Number of context switches [This event is an alias of
+        context-switches]. Unit: software]
+        software/config=3/
+  dummy
+       [A placeholder event that doesn't count anything. Unit: software]
+        software/config=9/
+  emulation-faults
+       [Number of kernel handled unimplemented instruction faults handled
+        through emulation. Unit: software]
+        software/config=8/
+  faults
+       [Number of page faults [This event is an alias of page-faults]. Unit:
+        software]
+        software/config=2/
+  major-faults
+       [Number of major page faults. Major faults require I/O to handle. Unit:
+        software]
+        software/config=6/
+  migrations
+       [Number of times a process has migrated to a new CPU [This event is an
+        alias of cpu-migrations]. Unit: software]
+        software/config=4/
+  minor-faults
+       [Number of minor page faults. Minor faults don't require I/O to handle.
+        Unit: software]
+        software/config=5/
+  page-faults
+       [Number of page faults [This event is an alias of faults]. Unit:
+        software]
+        software/config=2/
+  task-clock
+       [Per-task high-resolution timer based event. Unit: software]
+        software/config=1/
+
+tool:
+  core_wide
+       [1 if not SMT,if SMT are events being gathered on all SMT threads 1
+        otherwise 0. Unit: tool]
+        tool/config=0xd/
+  duration_time
+       [Wall clock interval time in nanoseconds. Unit: tool]
+        tool/config=1/
+  has_pmem
+       [1 if persistent memory installed otherwise 0. Unit: tool]
+        tool/config=4/
+  num_cores
+       [Number of cores. A core consists of 1 or more thread,with each thread
+        being associated with a logical Linux CPU. Unit: tool]
+        tool/config=5/
+  num_cpus
+       [Number of logical Linux CPUs. There may be multiple such CPUs on a
+        core. Unit: tool]
+        tool/config=6/
+  num_cpus_online
+       [Number of online logical Linux CPUs. There may be multiple such CPUs
+        on a core. Unit: tool]
+        tool/config=7/
+  num_dies
+       [Number of dies. Each die has 1 or more cores. Unit: tool]
+        tool/config=8/
+  num_packages
+       [Number of packages. Each package has 1 or more die. Unit: tool]
+        tool/config=9/
+  smt_on
+       [1 if simultaneous multithreading (aka hyperthreading) is enable
+        otherwise 0. Unit: tool]
+        tool/config=0xb/
+  system_time
+       [System/kernel time in nanoseconds. Unit: tool]
+        tool/config=3/
+  system_tsc_freq
+       [The amount a Time Stamp Counter (TSC) increases per second. Unit: tool]
+        tool/config=0xc/
+  target_cpu
+       [1 if CPUs being analyzed,0 if threads/processes. Unit: tool]
+        tool/config=0xe/
+  user_time
+       [User (non-kernel) time in nanoseconds. Unit: tool]
+        tool/config=2/

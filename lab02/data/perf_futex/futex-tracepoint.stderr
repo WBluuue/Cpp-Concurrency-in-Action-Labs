@@ -1,0 +1,11 @@
+event syntax error: 'syscalls:sys_enter_futex'
+                     \___ can't access trace events
+
+Error:	No permissions to read /sys/kernel/tracing//events/syscalls/sys_enter_futex
+Hint:	Try 'sudo mount -o remount,mode=755 /sys/kernel/tracing/'
+
+Run 'perf list' for a list of valid events
+
+ Usage: perf stat [<options>] [<command>]
+
+    -e, --event <event>   event selector. use 'perf list' to list available events

@@ -2,3 +2,6 @@
 build/
 lab*/bench
 lab*/test
+__pycache__/
+*.pyc
+*.strace

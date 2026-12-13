@@ -298,7 +298,7 @@ def summarize(path, rows, metrics):
 
 
 def main():
-    repo = Path(__file__).resolve().parents[1]
+    repo = Path(__file__).resolve().parents[2]
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output_root", nargs="?", type=Path, default=repo / "build/lab02-benchmark/perf_futex")
     args = parser.parse_args()

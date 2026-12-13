@@ -121,8 +121,8 @@ def topology_environment(layouts=LAYOUTS):
     ))
 
 
-def config(layout, producers, consumers, capacity):
-    return ("cv_queue", layout, LAYOUTS[layout], str(producers), str(consumers),
+def config(layout, producers, consumers, capacity, implementation="cv_queue"):
+    return (implementation, layout, LAYOUTS[layout], str(producers), str(consumers),
             str(capacity), str(TOTAL))
 
 
@@ -141,6 +141,8 @@ def validate_metrics(fields, total):
 def run_sample(directory, bench, phase, key, repeat):
     implementation, layout, cpus, *args = key
     cmd = ["timeout", TIMEOUT, "taskset", "-c", cpus, str(bench), *args]
+    if implementation != "cv_queue":
+        cmd.append(implementation)
     result = subprocess.run(cmd, capture_output=True, text=True, errors="replace")
     code = result.returncode
     status = "timeout" if code == 124 else "failed"
@@ -232,7 +234,7 @@ def summarize(rows, configs):
 
 
 def main():
-    repo = Path(__file__).resolve().parents[1]
+    repo = Path(__file__).resolve().parents[2]
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output_root", nargs="?", type=Path, default=repo / "build/lab02-benchmark/topology")
     args = parser.parse_args()

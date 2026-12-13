@@ -1,0 +1,96 @@
+futex A1 repeat=1 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 299): Operation not permitted
+See futex-A1-1.stdout/.stderr and raw capture.
+futex A2 repeat=1 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 303): Operation not permitted
+See futex-A2-1.stdout/.stderr and raw capture.
+futex B1 repeat=1 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 307): Operation not permitted
+See futex-B1-1.stdout/.stderr and raw capture.
+futex B2 repeat=1 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 311): Operation not permitted
+See futex-B2-1.stdout/.stderr and raw capture.
+futex B3 repeat=1 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 315): Operation not permitted
+See futex-B3-1.stdout/.stderr and raw capture.
+futex C1 repeat=1 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 319): Operation not permitted
+See futex-C1-1.stdout/.stderr and raw capture.
+futex C2 repeat=1 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 323): Operation not permitted
+See futex-C2-1.stdout/.stderr and raw capture.
+futex C3 repeat=1 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 327): Operation not permitted
+See futex-C3-1.stdout/.stderr and raw capture.
+futex C3 repeat=2 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 331): Operation not permitted
+See futex-C3-2.stdout/.stderr and raw capture.
+futex C2 repeat=2 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 335): Operation not permitted
+See futex-C2-2.stdout/.stderr and raw capture.
+futex C1 repeat=2 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 339): Operation not permitted
+See futex-C1-2.stdout/.stderr and raw capture.
+futex B3 repeat=2 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 343): Operation not permitted
+See futex-B3-2.stdout/.stderr and raw capture.
+futex B2 repeat=2 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 347): Operation not permitted
+See futex-B2-2.stdout/.stderr and raw capture.
+futex B1 repeat=2 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 351): Operation not permitted
+See futex-B1-2.stdout/.stderr and raw capture.
+futex A2 repeat=2 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 355): Operation not permitted
+See futex-A2-2.stdout/.stderr and raw capture.
+futex A1 repeat=2 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 359): Operation not permitted
+See futex-A1-2.stdout/.stderr and raw capture.
+futex A1 repeat=3 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 363): Operation not permitted
+See futex-A1-3.stdout/.stderr and raw capture.
+futex A2 repeat=3 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 367): Operation not permitted
+See futex-A2-3.stdout/.stderr and raw capture.
+futex B1 repeat=3 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 371): Operation not permitted
+See futex-B1-3.stdout/.stderr and raw capture.
+futex B2 repeat=3 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 375): Operation not permitted
+See futex-B2-3.stdout/.stderr and raw capture.
+futex B3 repeat=3 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 379): Operation not permitted
+See futex-B3-3.stdout/.stderr and raw capture.
+futex C1 repeat=3 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 383): Operation not permitted
+See futex-C1-3.stdout/.stderr and raw capture.
+futex C2 repeat=3 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 387): Operation not permitted
+See futex-C2-3.stdout/.stderr and raw capture.
+futex C3 repeat=3 status=failed exit=1
+strace: do_test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted
+strace: attach: ptrace(PTRACE_SEIZE, 391): Operation not permitted
+See futex-C3-3.stdout/.stderr and raw capture.
