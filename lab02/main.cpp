@@ -1,3 +1,4 @@
+#include <algorithm>
 #include <array>
 #include <cstddef>
 #include <exception>
@@ -385,6 +386,99 @@ void test_ownership_on_close()
     CHECK(pending.get()==original);
     CHECK(*pending==20);
 }
+
+void test_concurrent(std::size_t producer_count,std::size_t consumer_count,
+                     std::size_t capacity,std::size_t count)
+{
+    const auto total=producer_count*count;
+    BoundedBlockingQueue<std::size_t> queue(capacity);
+    std::latch start(static_cast<std::ptrdiff_t>(producer_count+consumer_count));
+    std::vector<std::size_t> produced(producer_count);
+    std::vector<std::vector<std::size_t>> consumed(consumer_count);
+    std::vector<std::jthread> producers(producer_count);
+    std::vector<std::jthread> consumers(consumer_count);
+
+    for(std::size_t id=0;id<consumers.size();++id)
+    {
+        consumers[id]=std::jthread([&,id]
+        {
+            auto& values=consumed[id];
+            start.arrive_and_wait();
+            while(auto value=queue.wait_and_pop())
+                values.push_back(*value);
+        });
+    }
+    for(std::size_t id=0;id<producers.size();++id)
+    {
+        producers[id]=std::jthread([&,id]
+        {
+            const auto first=id*count;
+            start.arrive_and_wait();
+            std::size_t pushed=0;
+            for(;pushed<count;++pushed)
+            {
+                if(!queue.push(first+pushed))
+                    break;
+            }
+            produced[id]=pushed;
+        });
+    }
+
+    for(auto& producer:producers)
+        producer.join();
+    queue.close();
+    for(auto& consumer:consumers)
+        consumer.join();
+
+    for(std::size_t id=0;id<produced.size();++id)
+    {
+        if(produced[id]!=count)
+            throw std::runtime_error("Producer "+std::to_string(id)+
+                                     " could not enqueue value "+std::to_string(id*count+produced[id]));
+    }
+
+    std::vector<unsigned char> seen(total);
+    std::size_t consumed_count=0;
+    for(std::size_t id=0;id<consumed.size();++id)
+    {
+        for(auto value:consumed[id])
+        {
+            if(value>=total)
+                throw std::runtime_error("Consumer "+std::to_string(id)+
+                                         " returned out-of-range value "+std::to_string(value));
+            if(seen[value])
+                throw std::runtime_error("Duplicate value "+std::to_string(value)+
+                                         " in consumer "+std::to_string(id)+" results");
+            seen[value]=1;
+            ++consumed_count;
+        }
+    }
+    if(consumed_count!=total)
+    {
+        const auto missing=std::find(seen.cbegin(),seen.cend(),0)-seen.cbegin();
+        throw std::runtime_error("Consumed "+std::to_string(consumed_count)+
+                                 " of "+std::to_string(total)+" values, first missing value "+
+                                 std::to_string(missing));
+    }
+
+    // With one consumer, its result order is the dequeue order.
+    if(consumer_count==1)
+    {
+        std::vector<std::size_t> next_offset(producer_count);
+        for(auto value:consumed.front())
+        {
+            const auto id=value/count;
+            const auto expected=id*count+next_offset[id];
+            if(value!=expected)
+                throw std::runtime_error("Producer "+std::to_string(id)+
+                                         " FIFO mismatch, expected "+std::to_string(expected)+
+                                         ", got "+std::to_string(value));
+            ++next_offset[id];
+        }
+    }
+    CHECK(queue.empty());
+    CHECK(queue.is_closed());
+}
 }
 
 int main()
@@ -396,6 +490,16 @@ int main()
         test();
         std::cout<<"PASS\n";
         ++passed;
+    };
+    auto run_concurrent=[&](std::string_view name,std::size_t producers,std::size_t consumers,
+                            std::size_t capacity,std::size_t count)
+    {
+        run(std::string(name)+" "+std::to_string(producers)+"P"+std::to_string(consumers)+
+            "C capacity="+std::to_string(capacity)+" items/producer="+std::to_string(count)+
+            " values=[0,"+std::to_string(producers*count)+")",[&]
+        {
+            test_concurrent(producers,consumers,capacity,count);
+        });
     };
 
     try
@@ -422,6 +526,29 @@ int main()
         run("Close Draining",test_close_draining);
         run("Concurrent Close",test_concurrent_close);
         run("Ownership on Close",test_ownership_on_close);
+
+        struct ThreadCounts
+        {
+            std::string_view name;
+            std::size_t producers;
+            std::size_t consumers;
+        };
+        constexpr ThreadCounts combinations[]
+        {
+            {"MPSC",4,1},
+            {"SPMC",1,4},
+            {"MPMC",2,2},
+            {"MPMC",4,4},
+            {"MPMC",8,8}
+        };
+        for(auto [name,producers,consumers]:combinations)
+        {
+            for(auto capacity:capacities)
+                run_concurrent(name,producers,consumers,capacity,10'000);
+        }
+
+        run_concurrent("MPMC stress",4,4,1,100'000);
+        run_concurrent("MPMC stress",8,8,256,100'000);
     }
     catch(const std::exception& error)
     {

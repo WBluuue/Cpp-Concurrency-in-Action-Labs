@@ -97,7 +97,6 @@ public:
 
         if(queue_.empty())
         {
-            // queue is closed
             return std::nullopt;
         }
 
