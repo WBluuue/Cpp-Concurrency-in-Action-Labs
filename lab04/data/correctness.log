@@ -1,0 +1,68 @@
+UpdateCTestConfiguration  from :/home/Bluuue/Desktop/Cpp-Concurrency-in-Action-Labs/build/lab04-benchmark/release/DartConfiguration.tcl
+Test project /home/Bluuue/Desktop/Cpp-Concurrency-in-Action-Labs/build/lab04-benchmark/release
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: counter_test
+
+1: Test command: /home/Bluuue/Desktop/Cpp-Concurrency-in-Action-Labs/build/lab04-benchmark/release/counter_test
+1: Working Directory: /home/Bluuue/Desktop/Cpp-Concurrency-in-Action-Labs/build/lab04-benchmark/release
+1: Test timeout computed to be: 60
+1: C1 global mutex / initial ... PASS
+1: C1 global mutex / single worker ... PASS
+1: C1 global mutex / individual shards ... PASS
+1: C1 global mutex / parallel distinct shards ... PASS
+1: C1 global mutex / parallel shared shard ... PASS
+1: C1 global mutex / parallel reads and updates ... PASS
+1: C2 global atomic / initial ... PASS
+1: C2 global atomic / single worker ... PASS
+1: C2 global atomic / individual shards ... PASS
+1: C2 global atomic / parallel distinct shards ... PASS
+1: C2 global atomic / parallel shared shard ... PASS
+1: C2 global atomic / parallel reads and updates ... PASS
+1: C3 sharded / initial ... PASS
+1: C3 sharded / single worker ... PASS
+1: C3 sharded / individual shards ... PASS
+1: C3 sharded / parallel distinct shards ... PASS
+1: C3 sharded / parallel shared shard ... PASS
+1: C3 sharded / parallel reads and updates ... PASS
+1: C4 padded sharded / initial ... PASS
+1: C4 padded sharded / single worker ... PASS
+1: C4 padded sharded / individual shards ... PASS
+1: C4 padded sharded / parallel distinct shards ... PASS
+1: C4 padded sharded / parallel shared shard ... PASS
+1: C4 padded sharded / parallel reads and updates ... PASS
+1: C4 / padded layout ... PASS
+1: C5 approximate / initial ... PASS
+1: C5 approximate / single worker ... PASS
+1: C5 approximate / individual shards ... PASS
+1: C5 approximate / parallel distinct shards ... PASS
+1: C5 approximate / parallel shared shard ... PASS
+1: C5 approximate / parallel reads and updates ... PASS
+1: C6 padded approximate / initial ... PASS
+1: C6 padded approximate / single worker ... PASS
+1: C6 padded approximate / individual shards ... PASS
+1: C6 padded approximate / parallel distinct shards ... PASS
+1: C6 padded approximate / parallel shared shard ... PASS
+1: C6 padded approximate / parallel reads and updates ... PASS
+1: C5 approximate / threshold=1 ... PASS
+1: C5 approximate / threshold=2 ... PASS
+1: C5 approximate / threshold=3 ... PASS
+1: C5 approximate / threshold=17 ... PASS
+1: C5 approximate / threshold=1024 ... PASS
+1: C6 padded approximate / threshold=1 ... PASS
+1: C6 padded approximate / threshold=2 ... PASS
+1: C6 padded approximate / threshold=3 ... PASS
+1: C6 padded approximate / threshold=17 ... PASS
+1: C6 padded approximate / threshold=1024 ... PASS
+1: C6 / padded layout ... PASS
+1: 48 passed, 0 failed
+1/1 Test #1: counter_test .....................   Passed    0.07 sec
+
+100% tests passed out of 1
+
+Total Test time (real) =   0.07 sec

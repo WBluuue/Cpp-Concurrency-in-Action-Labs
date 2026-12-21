@@ -1,0 +1,35 @@
+Command: g++ -std=c++20 -I /home/Bluuue/Desktop/Cpp-Concurrency-in-Action-Labs/lab04 -fdump-lang-class=/home/Bluuue/Desktop/Cpp-Concurrency-in-Action-Labs/build/lab04-benchmark/release/layout_probe.classes -c /home/Bluuue/Desktop/Cpp-Concurrency-in-Action-Labs/build/lab04-benchmark/release/layout_probe.cpp -o /home/Bluuue/Desktop/Cpp-Concurrency-in-Action-Labs/build/lab04-benchmark/release/layout_probe.o
+Exit: 0
+
+Class shared_counter<4>::slot
+   size=48 align=8
+   base size=48 base align=8
+shared_counter<4>::slot (0x0x7f9a6b1546c0) 0
+Class shared_counter<4>
+   size=192 align=8
+   base size=192 base align=8
+shared_counter<4> (0x0x7f9a6b1545a0) 0
+Class padded_shared_counter<4>::slot
+   size=64 align=64
+   base size=48 base align=64
+padded_shared_counter<4>::slot (0x0x7f9a6b154840) 0
+Class padded_shared_counter<4>
+   size=256 align=64
+   base size=256 base align=64
+padded_shared_counter<4> (0x0x7f9a6b154720) 0
+Class approximate_counter<4>::slot
+   size=48 align=8
+   base size=48 base align=8
+approximate_counter<4>::slot (0x0x7f9a6b1549c0) 0
+Class approximate_counter<4>
+   size=248 align=8
+   base size=248 base align=8
+approximate_counter<4> (0x0x7f9a6b1548a0) 0
+Class padded_approximate_counter<4>::slot
+   size=64 align=64
+   base size=48 base align=64
+padded_approximate_counter<4>::slot (0x0x7f9a6b154b40) 0
+Class padded_approximate_counter<4>
+   size=384 align=64
+   base size=328 base align=64
+padded_approximate_counter<4> (0x0x7f9a6b154a20) 0

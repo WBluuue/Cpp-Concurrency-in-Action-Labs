@@ -1,0 +1,8 @@
+0.018813106,2097398,2097398,2097398,0,,
+39.50;msec;task-clock:u;39496670;100.00;;
+0;;context-switches:u;39496670;100.00;;
+0;;cpu-migrations:u;39496670;100.00;;
+111014311;;cpu_core/cycles/u;39496670;100.00;;
+166373889;;cpu_core/instructions/u;39496670;100.00;;
+27159;;cpu_core/cache-references/u;39496670;100.00;;
+12415;;cpu_core/cache-misses/u;39496670;100.00;;
