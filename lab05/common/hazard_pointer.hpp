@@ -99,6 +99,11 @@ public:
         }
     }
 
+    void publish(void* ptr) noexcept
+    {
+        pointer_.store(ptr);
+    }
+
     void reset()
     {
         pointer_.store(nullptr);

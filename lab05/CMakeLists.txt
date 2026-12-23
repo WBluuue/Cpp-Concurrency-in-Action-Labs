@@ -52,3 +52,43 @@ foreach(test unprotected protected threshold compact shared_protection paused_pr
              exit_buffer reuse_buffer isolation destroy_all full_hazards)
     register_case(reclamation_test list.${test} retirement)
 endforeach()
+
+add_executable(linked_queue_test linked_queue/queue_test.cpp)
+target_include_directories(linked_queue_test PRIVATE common stack linked_queue)
+target_link_libraries(linked_queue_test PRIVATE Threads::Threads)
+target_compile_options(linked_queue_test PRIVATE -Wall -Wextra -Wpedantic -Wshadow)
+
+foreach(queue single_queue two_queue ms_queue hazard_queue)
+    foreach(test basic refill move_only lifetime push_exception pop_exception)
+        register_case(linked_queue_test ${queue}.${test} linked_queue)
+    endforeach()
+    register_case(linked_queue_test ${queue}.parallel_push queue_concurrency)
+    if(NOT queue STREQUAL "ms_queue")
+        foreach(test spsc mpsc spmc mpmc linearization stress)
+            register_case(linked_queue_test ${queue}.${test} queue_concurrency)
+        endforeach()
+    endif()
+endforeach()
+register_case(linked_queue_test hazard_queue.instance_reuse queue_concurrency)
+register_case(linked_queue_test hazard_queue.push_only queue_concurrency)
+
+set(instrumented_header "${CMAKE_CURRENT_BINARY_DIR}/instrumented_hazard_queue.hpp")
+add_custom_command(
+    OUTPUT "${instrumented_header}"
+    COMMAND ${CMAKE_COMMAND}
+        "-DINPUT=${CMAKE_CURRENT_SOURCE_DIR}/linked_queue/hazard_queue.hpp"
+        "-DOUTPUT=${instrumented_header}"
+        -P "${CMAKE_CURRENT_SOURCE_DIR}/linked_queue/instrument_hazard_queue.cmake"
+    DEPENDS linked_queue/hazard_queue.hpp linked_queue/instrument_hazard_queue.cmake
+    VERBATIM)
+add_executable(hazard_queue_interleaving_test
+    linked_queue/hazard_queue_interleaving_test.cpp "${instrumented_header}")
+target_include_directories(hazard_queue_interleaving_test PRIVATE
+    common stack "${CMAKE_CURRENT_BINARY_DIR}")
+target_link_libraries(hazard_queue_interleaving_test PRIVATE Threads::Threads)
+target_compile_options(hazard_queue_interleaving_test PRIVATE -Wall -Wextra -Wpedantic -Wshadow)
+foreach(test tail_cas_contention consumer_tail_help pause_after_head pause_before_next_publish
+             reclamation_rounds buffer_handoff)
+    add_test(NAME hazard_interleaving.${test} COMMAND hazard_queue_interleaving_test ${test})
+    set_tests_properties(hazard_interleaving.${test} PROPERTIES TIMEOUT 90 LABELS queue_instrumented)
+endforeach()
