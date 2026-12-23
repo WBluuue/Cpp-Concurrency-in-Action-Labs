@@ -92,3 +92,70 @@ foreach(test tail_cas_contention consumer_tail_help pause_after_head pause_befor
     add_test(NAME hazard_interleaving.${test} COMMAND hazard_queue_interleaving_test ${test})
     set_tests_properties(hazard_interleaving.${test} PROPERTIES TIMEOUT 90 LABELS queue_instrumented)
 endforeach()
+
+add_executable(ring_queue_test ring_queue/ring_queue_test.cpp)
+add_executable(mpmc_ring_test ring_queue/ring_queue_test.cpp)
+target_compile_definitions(mpmc_ring_test PRIVATE LAB05_TEST_MPMC_RING)
+
+function(instrument_ring class file output)
+    set(header "${CMAKE_CURRENT_BINARY_DIR}/instrumented_${class}.hpp")
+    add_custom_command(
+        OUTPUT "${header}"
+        COMMAND ${CMAKE_COMMAND}
+            "-DCLASS=${class}"
+            "-DINPUT=${CMAKE_CURRENT_SOURCE_DIR}/ring_queue/${file}"
+            "-DOUTPUT=${header}"
+            -P "${CMAKE_CURRENT_SOURCE_DIR}/ring_queue/instrument_ring_queue.cmake"
+        DEPENDS "ring_queue/${file}" ring_queue/instrument_ring_queue.cmake
+        VERBATIM)
+    set(${output} "${header}" PARENT_SCOPE)
+endfunction()
+
+instrument_ring(MutexRingQueue mutex_ring_queue.hpp ring_mutex_header)
+instrument_ring(SPSCRingQueue lock_free_SPSC_queue.hpp ring_spsc_header)
+instrument_ring(CacheLineUpQueue cache_lineup_queue.hpp ring_cached_header)
+instrument_ring(MPMCQueue MPMC_queue.hpp ring_mpmc_header)
+add_executable(ring_rollover_test ring_queue/ring_interleaving_test.cpp
+    "${ring_mutex_header}" "${ring_spsc_header}" "${ring_cached_header}")
+add_executable(mpmc_ring_interleaving_test ring_queue/ring_interleaving_test.cpp
+    "${ring_mpmc_header}")
+target_compile_definitions(mpmc_ring_interleaving_test PRIVATE LAB05_TEST_MPMC_RING)
+
+foreach(target ring_queue_test mpmc_ring_test ring_rollover_test mpmc_ring_interleaving_test)
+    target_include_directories(${target} PRIVATE ring_queue "${CMAKE_CURRENT_BINARY_DIR}")
+    target_link_libraries(${target} PRIVATE Threads::Threads)
+    target_compile_options(${target} PRIVATE -Wall -Wextra -Wpedantic -Wshadow)
+endforeach()
+
+foreach(queue mutex_ring spsc_ring cached_ring mpmc_ring)
+    if(queue STREQUAL "mpmc_ring")
+        set(target mpmc_ring_test)
+    else()
+        set(target ring_queue_test)
+    endif()
+    foreach(test invalid_capacity capacity_one basic model_reuse move_only lifetime)
+        register_case(${target} ${queue}.${test} ring_queue)
+    endforeach()
+    foreach(test spsc stress)
+        register_case(${target} ${queue}.${test} ring_concurrency)
+    endforeach()
+    if(queue STREQUAL "mutex_ring" OR queue STREQUAL "mpmc_ring")
+        foreach(test mpsc spmc mpmc)
+            register_case(${target} ${queue}.${test} ring_concurrency)
+        endforeach()
+    endif()
+    if(NOT queue STREQUAL "mpmc_ring")
+        register_case(${target} ${queue}.exception ring_exception)
+    endif()
+endforeach()
+foreach(test producer_gap consumer_gap)
+    register_case(mpmc_ring_test mpmc_ring.${test} ring_interleaving)
+endforeach()
+foreach(test mutex_rollover spsc_rollover cached_rollover)
+    add_test(NAME ring_instrumented.${test} COMMAND ring_rollover_test ${test})
+    set_tests_properties(ring_instrumented.${test} PROPERTIES TIMEOUT 90 LABELS ring_instrumented)
+endforeach()
+foreach(test push_cas_contention pop_cas_contention rollover_full rollover_empty rollover_transfer)
+    add_test(NAME mpmc_instrumented.${test} COMMAND mpmc_ring_interleaving_test ${test})
+    set_tests_properties(mpmc_instrumented.${test} PROPERTIES TIMEOUT 20 LABELS ring_instrumented)
+endforeach()
