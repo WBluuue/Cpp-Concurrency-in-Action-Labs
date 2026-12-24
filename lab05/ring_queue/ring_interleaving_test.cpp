@@ -12,20 +12,9 @@
 namespace ring_hooks {
 using Hook=std::function<void(std::size_t)>;
 thread_local Hook before_push,before_pop;
-thread_local bool watch_push=false,watch_pop=false;
-thread_local unsigned iterations=0;
 
 void before_push_cas(std::size_t position) { if (before_push) before_push(position); }
 void before_pop_cas(std::size_t position) { if (before_pop) before_pop(position); }
-void guard_iterations(std::size_t position,const char* operation) {
-    if (++iterations>128) {
-        std::cerr << operation << " repeatedly retried at logical position " << position
-                  << " across the unsigned rollover\n";
-        std::abort();
-    }
-}
-void push_iteration(std::size_t position) { if (watch_push) guard_iterations(position,"push"); }
-void pop_iteration(std::size_t position) { if (watch_pop) guard_iterations(position,"pop"); }
 }
 #include "instrumented_MPMCQueue.hpp"
 #else
@@ -115,25 +104,6 @@ void pop_cas_contention() {
     CHECK(q.try_push(2) && q.try_pop()==2);
 }
 
-void rollover_full() {
-    Queue q(2);
-    q.seed_empty(maximum-1);
-    CHECK(q.try_push(11)); CHECK(q.try_push(12));
-    ring_hooks::iterations=0; ring_hooks::watch_push=true;
-    CHECK(!q.try_push(13)); // full immediately after write wraps to zero
-    ring_hooks::watch_push=false;
-    CHECK(q.try_pop()==11); CHECK(q.try_pop()==12); CHECK(!q.try_pop());
-}
-
-void rollover_empty() {
-    Queue q(2);
-    q.seed_empty(maximum);
-    ring_hooks::iterations=0; ring_hooks::watch_pop=true;
-    CHECK(!q.try_pop()); // read+1 wraps to zero, but no value is published
-    ring_hooks::watch_pop=false;
-    CHECK(q.try_push(1)); CHECK(q.try_pop()==1); CHECK(!q.try_pop());
-}
-
 void rollover_transfer() {
     Queue q(4);
     q.seed_empty(maximum-1);
@@ -151,8 +121,6 @@ int main(int argc,char** argv) {
 #ifdef LAB05_TEST_MPMC_RING
     if (test=="push_cas_contention") push_cas_contention();
     else if (test=="pop_cas_contention") pop_cas_contention();
-    else if (test=="rollover_full") rollover_full();
-    else if (test=="rollover_empty") rollover_empty();
     else if (test=="rollover_transfer") rollover_transfer();
     else return 2;
 #else

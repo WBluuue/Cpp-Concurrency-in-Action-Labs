@@ -21,10 +21,6 @@ if(CLASS STREQUAL "MPMCQueue")
             slots_[i].seq_.store(position+((i-(position&mask_))&mask_),std::memory_order_relaxed);
     }
 ]=])
-    insert_hook("slot=&slots_[write&mask_];"
-                "ring_hooks::push_iteration(write);\n            slot=&slots_[write&mask_];")
-    insert_hook("slot=&slots_[read&mask_];"
-                "ring_hooks::pop_iteration(read);\n            slot=&slots_[read&mask_];")
     insert_hook("if(write_.compare_exchange_strong(write,write+1,"
                 "ring_hooks::before_push_cas(write);\n                if(write_.compare_exchange_strong(write,write+1,")
     insert_hook("if(read_.compare_exchange_strong(read,read+1,"

@@ -12,6 +12,7 @@
 | [Lab02](lab02/) | Bounded Blocking Queue | CV、Semaphore、MPMC、ThreadSanitizer、CPU Affinity、perf |
 | [Lab03](lab03/) | Atomic Operations & Memory Ordering | 原子操作汇编、内存序、共享原子计数、x86-TSO、Store Buffering |
 | [Lab04](lab04/) | Scalable Counter Benchmark | Mutex、relaxed Atomic、分片、False Sharing、Threshold、Accuracy、读写竞争 |
+| [Lab05](lab05/) | Concurrent Data Structures | Stack、Linked Queue、Ring Queue、Hazard Pointer、CPU Affinity |
 
 ## 实验精选
 
@@ -49,6 +50,10 @@ CV 和 Semaphore 队列分别通过 39 项与 12 项正确性测试及 TSan 验�
 ![Approximate Counter Threshold Sweep](lab04/figures/threshold_throughput.svg)
 
 [完整实验报告、数据与复现](lab04/README.md)
+
+### Lab05 — Concurrent Data Structures
+
+对照 Stack、Linked Queue 和 Ring Queue 的同步设计，涵盖 Hazard Pointer 批量延迟回收、SPSC 的 Cache Line Padding 与 Cached Index，以及按槽位序列号同步的 MPMC Ring Queue。最终 Release CTest 通过 139 项，B1–B7 完成 1,800 次正式吞吐量测量，并单独分析 CPU Affinity、CAS 竞争和回收尾延迟。[实现与正确性测试](lab05/README.md) · [性能报告、图表与复现](lab05/benchmarks/README.md)
 
 ## 实验环境
 

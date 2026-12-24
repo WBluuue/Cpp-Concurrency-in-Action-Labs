@@ -1,0 +1,27 @@
+{
+  "registered_cases": 360,
+  "eligible_cases": 360,
+  "throughput_cases": 360,
+  "throughput_success": 1800,
+  "invalidated_or_missing_cases": [],
+  "warmups": 360,
+  "latency_samples": 83200054,
+  "latency_api_success": 40960000,
+  "latency_cases": 141,
+  "latency_runs": 705,
+  "trace_samples": 6553600,
+  "perf_command_runs": 1060,
+  "perf_event_values": 1834,
+  "cas_diagnostic_runs": 60,
+  "cas_warmups": 12,
+  "failures": 3,
+  "groups": {
+    "B1": 52,
+    "B2": 26,
+    "B3": 59,
+    "B4": 110,
+    "B5": 51,
+    "B6": 10,
+    "B7": 52
+  }
+}

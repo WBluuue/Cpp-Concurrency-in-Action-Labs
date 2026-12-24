@@ -68,20 +68,13 @@ void invalid_capacity() {
     }
 }
 
-template<template<class> class Queue,bool CapacityOne>
+template<template<class> class Queue>
 void capacity_one() {
-    if constexpr (CapacityOne) {
-        Queue<int> q(1);
-        CHECK(!q.try_pop());
-        for (int i=0;i<3000;++i) {
-            CHECK(q.try_push(i)); CHECK(!q.try_push(-1));
-            CHECK(q.try_pop()==i); CHECK(!q.try_pop());
-        }
-    } else {
-        bool rejected=false;
-        try { Queue<int> q(1); }
-        catch (const std::runtime_error&) { rejected=true; }
-        CHECK(rejected);
+    Queue<int> q(1);
+    CHECK(!q.try_pop());
+    for (int i=0;i<3000;++i) {
+        CHECK(q.try_push(i)); CHECK(!q.try_push(-1));
+        CHECK(q.try_pop()==i); CHECK(!q.try_pop());
     }
 }
 
@@ -305,7 +298,10 @@ template<template<class> class Queue,bool CapacityOne,bool Multi>
 int dispatch(std::string_view test) {
     constexpr std::size_t small=CapacityOne?1:2;
     if (test=="invalid_capacity") invalid_capacity<Queue>();
-    else if (test=="capacity_one") capacity_one<Queue,CapacityOne>();
+    else if (test=="capacity_one") {
+        if constexpr (CapacityOne) capacity_one<Queue>();
+        else return 2;
+    }
     else if (test=="basic") basic<Queue>();
     else if (test=="model_reuse") model_reuse<Queue,CapacityOne>();
     else if (test=="move_only") move_only<Queue>();

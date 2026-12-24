@@ -1,0 +1,13 @@
+event,status,observations
+context-switches:u,user_filter_excludes_kernel_events,260
+cpu-migrations:u,user_filter_excludes_kernel_events,260
+cpu_core/branch-misses/u,multiplexed_below_85,1
+cpu_core/branches/u,multiplexed_below_85,1
+cpu_core/cycles/u,multiplexed_below_85,8
+cpu_core/dtlb_load_misses.walk_completed/u,multiplexed_below_85,1
+cpu_core/dtlb_store_misses.walk_completed/u,multiplexed_below_85,1
+cpu_core/instructions/u,multiplexed_below_85,8
+cpu_core/longest_lat_cache.miss/u,multiplexed_below_85,2
+cpu_core/longest_lat_cache.reference/u,multiplexed_below_85,2
+cpu_core/mem_load_retired.l1_hit/u,multiplexed_below_85,1
+cpu_core/mem_load_retired.l1_miss/u,multiplexed_below_85,1
