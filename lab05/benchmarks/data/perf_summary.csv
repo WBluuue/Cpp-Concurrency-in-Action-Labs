@@ -1,0 +1,509 @@
+case,group,impl,mode,p,c,items,capacity,batch,payload,layout,cpus,policy,tag,latency,perf,trace,skip,metric,valid_runs,median,minimum,maximum
+B1-001,B1,mutex_stack,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,286.3008728,280.4435196,293.0423355
+B1-001,B1,mutex_stack,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,654.108902,635.8109512,660.6872864
+B1-001,B1,mutex_stack,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,ipc,5,2.268233,2.2545797,2.2988182
+B1-002,B1,mutex_stack,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/cycles/u_per_op,5,785.5432816,657.5391541,864.3088226
+B1-002,B1,mutex_stack,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/instructions/u_per_op,5,597.5192947,592.0892105,602.1625595
+B1-002,B1,mutex_stack,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,ipc,5,0.7606447,0.6891603,0.9157821
+B1-003,B1,mutex_stack,push,1,0,131072,0,1,64,physical,0,2H,,0,core,0,,cpu_core/cycles/u_per_op,5,290.0519409,286.0646286,292.8727341
+B1-003,B1,mutex_stack,push,1,0,131072,0,1,64,physical,0,2H,,0,core,0,,cpu_core/instructions/u_per_op,5,717.1843567,715.0727005,723.7683411
+B1-003,B1,mutex_stack,push,1,0,131072,0,1,64,physical,0,2H,,0,core,0,,ipc,5,2.4712725,2.4653264,2.5070711
+B1-004,B1,mutex_stack,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,221.0246658,216.9993134,222.1960678
+B1-004,B1,mutex_stack,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,644.6635056,638.5958099,650.2456207
+B1-004,B1,mutex_stack,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,ipc,5,2.9264497,2.9030608,2.9531404
+B1-005,B1,mutex_stack,pop,0,4,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/cycles/u_per_op,5,868.0220642,858.0067749,899.942009
+B1-005,B1,mutex_stack,pop,0,4,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/instructions/u_per_op,5,595.4290009,594.5016632,595.4659195
+B1-005,B1,mutex_stack,pop,0,4,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,ipc,5,0.6859607,0.6616714,0.6939438
+B1-006,B1,mutex_stack,pop,0,1,131072,0,1,64,physical,0,2H,,0,core,0,,cpu_core/cycles/u_per_op,5,235.9058685,227.090416,241.4836197
+B1-006,B1,mutex_stack,pop,0,1,131072,0,1,64,physical,0,2H,,0,core,0,,cpu_core/instructions/u_per_op,5,704.9082184,680.7016983,711.3999329
+B1-006,B1,mutex_stack,pop,0,1,131072,0,1,64,physical,0,2H,,0,core,0,,ipc,5,2.9880911,2.9403219,3.0130508
+B1-007,B1,retired_stack,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,281.2247467,278.9889832,283.0198898
+B1-007,B1,retired_stack,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,581.3568573,565.8486938,584.4419785
+B1-007,B1,retired_stack,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,ipc,5,2.0717083,2.0120871,2.0794846
+B1-008,B1,retired_stack,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/cycles/u_per_op,5,725.8520584,598.1997147,847.8582993
+B1-008,B1,retired_stack,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/instructions/u_per_op,5,526.4957199,523.1702499,527.529129
+B1-008,B1,retired_stack,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,ipc,5,0.7253485,0.6189484,0.8812235
+B1-009,B1,retired_stack,push,1,0,131072,0,1,64,physical,0,2H,,0,core,0,,cpu_core/cycles/u_per_op,5,291.1437836,285.0754318,295.2370377
+B1-009,B1,retired_stack,push,1,0,131072,0,1,64,physical,0,2H,,0,core,0,,cpu_core/instructions/u_per_op,5,654.4635544,653.1407166,660.5295029
+B1-009,B1,retired_stack,push,1,0,131072,0,1,64,physical,0,2H,,0,core,0,,ipc,5,2.2579438,2.2372854,2.29495
+B1-010,B1,retired_stack,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,240.4238358,235.5029221,244.1483536
+B1-010,B1,retired_stack,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,567.0702133,546.5933533,569.0321884
+B1-010,B1,retired_stack,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,ipc,5,2.3296989,2.3209621,2.3703607
+B1-011,B1,retired_stack,pop,0,4,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/cycles/u_per_op,5,1515.3275681,1240.5225754,1593.9574738
+B1-011,B1,retired_stack,pop,0,4,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/instructions/u_per_op,5,535.5614243,531.7438049,536.6765442
+B1-011,B1,retired_stack,pop,0,4,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,ipc,5,0.3541654,0.3360916,0.428645
+B1-012,B1,retired_stack,pop,0,1,131072,0,1,64,physical,0,2H,,0,core,0,,cpu_core/cycles/u_per_op,5,248.9447708,245.3712158,252.9099731
+B1-012,B1,retired_stack,pop,0,1,131072,0,1,64,physical,0,2H,,0,core,0,,cpu_core/instructions/u_per_op,5,634.8443451,626.9337234,642.4569397
+B1-012,B1,retired_stack,pop,0,1,131072,0,1,64,physical,0,2H,,0,core,0,,ipc,5,2.5462867,2.5101594,2.5911347
+B1-013,B1,single_queue,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,291.620697,290.3740616,301.8967133
+B1-013,B1,single_queue,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,659.0623703,646.4338608,668.1826782
+B1-013,B1,single_queue,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,ipc,5,2.2415495,2.2132824,2.2697012
+B1-014,B1,single_queue,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/cycles/u_per_op,5,677.746254,641.4373627,704.8568039
+B1-014,B1,single_queue,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/instructions/u_per_op,5,639.5278397,638.4783096,639.7207031
+B1-014,B1,single_queue,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,ipc,5,0.942061,0.9075896,0.9967051
+B1-015,B1,single_queue,push,1,0,131072,0,1,64,physical,0,2H,,0,core,0,,cpu_core/cycles/u_per_op,5,295.2515717,292.2472382,301.8117065
+B1-015,B1,single_queue,push,1,0,131072,0,1,64,physical,0,2H,,0,core,0,,cpu_core/instructions/u_per_op,5,724.1830826,708.0484848,728.959053
+B1-015,B1,single_queue,push,1,0,131072,0,1,64,physical,0,2H,,0,core,0,,ipc,5,2.4527662,2.4008238,2.4656787
+B1-016,B1,single_queue,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,222.5715485,215.5940552,227.685257
+B1-016,B1,single_queue,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,649.015152,621.4074707,654.6572113
+B1-016,B1,single_queue,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,ipc,5,2.9100039,2.8752727,2.9492821
+B1-017,B1,single_queue,pop,0,4,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/cycles/u_per_op,5,949.9656143,894.8989944,1098.7521286
+B1-017,B1,single_queue,pop,0,4,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/instructions/u_per_op,5,602.6671982,601.4581146,604.4753494
+B1-017,B1,single_queue,pop,0,4,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,ipc,5,0.6331367,0.5501471,0.6730914
+B1-018,B1,single_queue,pop,0,1,131072,0,1,64,physical,0,2H,,0,core,0,,cpu_core/cycles/u_per_op,5,249.3211594,241.0655365,251.9076309
+B1-018,B1,single_queue,pop,0,1,131072,0,1,64,physical,0,2H,,0,core,0,,cpu_core/instructions/u_per_op,5,723.7977753,699.751976,726.7742996
+B1-018,B1,single_queue,pop,0,1,131072,0,1,64,physical,0,2H,,0,core,0,,ipc,5,2.9027458,2.8850825,2.9741349
+B1-019,B1,two_queue,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,288.3391418,284.293396,295.8060455
+B1-019,B1,two_queue,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,663.0837097,646.8141785,668.5256348
+B1-019,B1,two_queue,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,ipc,5,2.2751644,2.258996,2.3059156
+B1-020,B1,two_queue,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/cycles/u_per_op,5,655.09095,546.3724213,658.1014481
+B1-020,B1,two_queue,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/instructions/u_per_op,5,642.8445587,640.2016296,643.364357
+B1-020,B1,two_queue,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,ipc,5,0.9816984,0.9768168,1.1753194
+B1-021,B1,two_queue,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,248.5805206,246.4824677,253.9217453
+B1-021,B1,two_queue,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,660.8703613,658.8156204,664.354744
+B1-021,B1,two_queue,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,ipc,5,2.6503107,2.6163759,2.6851527
+B1-022,B1,two_queue,pop,0,4,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/cycles/u_per_op,5,1039.8927307,997.1931381,1064.9142914
+B1-022,B1,two_queue,pop,0,4,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/instructions/u_per_op,5,619.2312775,618.9956665,619.8478088
+B1-022,B1,two_queue,pop,0,4,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,ipc,5,0.5952495,0.5812985,0.6209743
+B1-023,B1,hazard_queue,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,403.7675247,398.3058243,437.9703522
+B1-023,B1,hazard_queue,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,625.5476456,621.9033737,629.2541733
+B1-023,B1,hazard_queue,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,ipc,5,1.5527124,1.4282877,1.5613715
+B1-024,B1,hazard_queue,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/cycles/u_per_op,5,3915.6647568,3820.6681595,4027.1001205
+B1-024,B1,hazard_queue,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/instructions/u_per_op,5,638.2692108,637.6109772,639.8899231
+B1-024,B1,hazard_queue,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,ipc,5,0.163004,0.1588045,0.1668847
+B1-025,B1,hazard_queue,push,1,0,131072,0,1,64,physical,0,2H,,0,core,0,,cpu_core/cycles/u_per_op,5,413.8294067,408.772995,500.5210495
+B1-025,B1,hazard_queue,push,1,0,131072,0,1,64,physical,0,2H,,0,core,0,,cpu_core/instructions/u_per_op,5,712.2931595,712.2249756,714.9186249
+B1-025,B1,hazard_queue,push,1,0,131072,0,1,64,physical,0,2H,,0,core,0,,ipc,5,1.7212241,1.4229671,1.748938
+B1-026,B1,hazard_queue,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,367.3177948,362.4529724,372.8861313
+B1-026,B1,hazard_queue,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,628.9990921,627.8910294,633.3119049
+B1-026,B1,hazard_queue,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,ipc,5,1.7180377,1.6984056,1.7323379
+B1-027,B1,hazard_queue,pop,0,4,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/cycles/u_per_op,5,2028.5092316,1903.555481,2162.7016144
+B1-027,B1,hazard_queue,pop,0,4,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/instructions/u_per_op,5,622.202858,621.4963303,626.5410309
+B1-027,B1,hazard_queue,pop,0,4,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,ipc,5,0.3063845,0.2897029,0.3264924
+B1-028,B1,hazard_queue,pop,0,1,131072,0,1,64,physical,0,2H,,0,core,0,,cpu_core/cycles/u_per_op,5,372.7048721,366.0826721,374.2140121
+B1-028,B1,hazard_queue,pop,0,1,131072,0,1,64,physical,0,2H,,0,core,0,,cpu_core/instructions/u_per_op,5,685.989296,669.9190292,689.7491913
+B1-028,B1,hazard_queue,pop,0,1,131072,0,1,64,physical,0,2H,,0,core,0,,ipc,5,1.836549,1.8299665,1.8732879
+B1-029,B1,mutex_ring,push,1,0,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,144.0018921,135.2320099,145.3987503
+B1-029,B1,mutex_ring,push,1,0,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,253.6912155,239.2448349,258.9599152
+B1-029,B1,mutex_ring,push,1,0,131072,131072,1,8,physical,0,2H,,1,core,0,,ipc,5,1.7691435,1.6951157,1.7848854
+B1-030,B1,mutex_ring,push,4,0,131072,131072,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/cycles/u_per_op,5,322.3840637,298.5166321,355.3837128
+B1-030,B1,mutex_ring,push,4,0,131072,131072,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/instructions/u_per_op,5,234.2807007,232.5709534,235.5519638
+B1-030,B1,mutex_ring,push,4,0,131072,131072,1,8,physical,"0,2,4,6",2H,,0,core,0,,ipc,5,0.7272354,0.6628102,0.7790888
+B1-031,B1,mutex_ring,pop,0,1,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,106.1940155,104.8561783,109.8088455
+B1-031,B1,mutex_ring,pop,0,1,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,287.5846405,268.2540436,288.8721771
+B1-031,B1,mutex_ring,pop,0,1,131072,131072,1,8,physical,0,2H,,1,core,0,,ipc,5,2.7001235,2.5448089,2.742658
+B1-032,B1,mutex_ring,pop,0,4,131072,131072,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/cycles/u_per_op,5,352.2590942,331.1838608,372.4842377
+B1-032,B1,mutex_ring,pop,0,4,131072,131072,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/instructions/u_per_op,5,262.2796249,261.4851913,262.6852341
+B1-032,B1,mutex_ring,pop,0,4,131072,131072,1,8,physical,"0,2,4,6",2H,,0,core,0,,ipc,5,0.745716,0.7020034,0.791059
+B1-033,B1,mpmc_ring,push,1,0,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,126.215744,118.7042847,127.9618454
+B1-033,B1,mpmc_ring,push,1,0,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,122.8436356,115.7584,125.3947372
+B1-033,B1,mpmc_ring,push,1,0,131072,131072,1,8,physical,0,2H,,1,core,0,,ipc,5,0.9755667,0.9718731,0.9831723
+B1-034,B1,mpmc_ring,push,4,0,131072,131072,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/cycles/u_per_op,5,2383.417511,1651.96875,2463.0564194
+B1-034,B1,mpmc_ring,push,4,0,131072,131072,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/instructions/u_per_op,5,129.600441,122.6201096,129.7037811
+B1-034,B1,mpmc_ring,push,4,0,131072,131072,1,8,physical,"0,2,4,6",2H,,0,core,0,,ipc,5,0.054393,0.0526177,0.0742267
+B1-035,B1,mpmc_ring,push,1,0,131072,131072,1,64,physical,0,2H,,0,core,0,,cpu_core/cycles/u_per_op,5,155.2076187,139.3710556,172.7119751
+B1-035,B1,mpmc_ring,push,1,0,131072,131072,1,64,physical,0,2H,,0,core,0,,cpu_core/instructions/u_per_op,5,225.2434311,223.3471527,230.2411346
+B1-035,B1,mpmc_ring,push,1,0,131072,131072,1,64,physical,0,2H,,0,core,0,,ipc,5,1.4747658,1.2978626,1.6244131
+B1-036,B1,mpmc_ring,pop,0,1,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,131.0437622,128.9483185,131.9596405
+B1-036,B1,mpmc_ring,pop,0,1,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,156.2443008,148.7637863,161.7639084
+B1-036,B1,mpmc_ring,pop,0,1,131072,131072,1,8,physical,0,2H,,1,core,0,,ipc,5,1.184031,1.1472743,1.2330899
+B1-037,B1,mpmc_ring,pop,0,4,131072,131072,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/cycles/u_per_op,5,2156.9863205,754.0350342,2306.5991974
+B1-037,B1,mpmc_ring,pop,0,4,131072,131072,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/instructions/u_per_op,5,155.2056961,142.5843201,155.3235703
+B1-037,B1,mpmc_ring,pop,0,4,131072,131072,1,8,physical,"0,2,4,6",2H,,0,core,0,,ipc,5,0.0719964,0.0673388,0.1890951
+B1-038,B1,mpmc_ring,pop,0,1,131072,131072,1,64,physical,0,2H,,0,core,0,,cpu_core/cycles/u_per_op,5,165.670517,142.5415344,188.2692337
+B1-038,B1,mpmc_ring,pop,0,1,131072,131072,1,64,physical,0,2H,,0,core,0,,cpu_core/instructions/u_per_op,5,225.6415405,218.8698502,229.3132477
+B1-038,B1,mpmc_ring,pop,0,1,131072,131072,1,64,physical,0,2H,,0,core,0,,ipc,5,1.3256349,1.1985046,1.5702831
+B1-039,B1,treiber,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,231.8982925,226.4317093,235.7132187
+B1-039,B1,treiber,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,526.5965118,512.7993011,534.1539688
+B1-039,B1,treiber,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,ipc,5,2.266118,2.2474304,2.2868898
+B1-040,B1,treiber,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/cycles/u_per_op,5,558.6677094,533.0364685,819.2409897
+B1-040,B1,treiber,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/instructions/u_per_op,5,474.9852371,473.8446426,475.6266098
+B1-040,B1,treiber,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,ipc,5,0.8513587,0.5788721,0.8910933
+B1-041,B1,treiber,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,204.6271744,196.9470444,208.7155533
+B1-041,B1,treiber,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,515.7245712,497.3928986,520.3385315
+B1-041,B1,treiber,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,ipc,5,2.5238398,2.4709446,2.5428613
+B1-042,B1,michael_scott,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,249.9173813,243.6243668,254.2495346
+B1-042,B1,michael_scott,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,544.7319031,541.295372,547.7521362
+B1-042,B1,michael_scott,push,1,0,131072,0,1,8,physical,0,2H,,1,core,0,,ipc,5,2.1785428,2.154388,2.2218441
+B1-043,B1,michael_scott,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/cycles/u_per_op,5,2948.3262863,2562.6582947,3088.4371567
+B1-043,B1,michael_scott,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,cpu_core/instructions/u_per_op,5,526.1381989,525.405014,527.4630585
+B1-043,B1,michael_scott,push,4,0,131072,0,1,8,physical,"0,2,4,6",2H,,0,core,0,,ipc,5,0.1784532,0.1707864,0.2050234
+B1-044,B1,michael_scott,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,212.800415,211.15065,214.8393631
+B1-044,B1,michael_scott,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,535.2626877,534.632782,535.6521072
+B1-044,B1,michael_scott,pop,0,1,131072,0,1,8,physical,0,2H,,1,core,0,,ipc,5,2.5123672,2.493268,2.5361289
+B1-045,B1,basic_spsc,push,1,0,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,4,39.4114113,36.0563049,41.5069962
+B1-045,B1,basic_spsc,push,1,0,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,4,112.095993,104.2315369,120.5154266
+B1-045,B1,basic_spsc,push,1,0,131072,131072,1,8,physical,0,2H,,1,core,0,,ipc,4,2.8971479,2.6638861,3.0220526
+B1-046,B1,basic_spsc,pop,0,1,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,46.9358368,45.6427231,49.64328
+B1-046,B1,basic_spsc,pop,0,1,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,150.9424133,136.2411575,156.7319717
+B1-046,B1,basic_spsc,pop,0,1,131072,131072,1,8,physical,0,2H,,1,core,0,,ipc,5,3.0405407,2.9849481,3.2997971
+B1-047,B1,padded_spsc,push,1,0,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,2,42.0317879,39.2701263,44.7934494
+B1-047,B1,padded_spsc,push,1,0,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,2,119.6138763,118.9416656,120.286087
+B1-047,B1,padded_spsc,push,1,0,131072,131072,1,8,physical,0,2H,,1,core,0,,ipc,2,2.8570789,2.6853499,3.0288078
+B1-048,B1,padded_spsc,pop,0,1,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,5,49.4625168,43.7910461,54.1097794
+B1-048,B1,padded_spsc,pop,0,1,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,5,154.027565,138.2525787,158.3714371
+B1-048,B1,padded_spsc,pop,0,1,131072,131072,1,8,physical,0,2H,,1,core,0,,ipc,5,3.157097,2.8433256,3.2730593
+B1-049,B1,cached_spsc,push,1,0,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,3,38.367485,37.107933,40.2198181
+B1-049,B1,cached_spsc,push,1,0,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,3,115.5182877,101.2476349,115.6549988
+B1-049,B1,cached_spsc,push,1,0,131072,131072,1,8,physical,0,2H,,1,core,0,,ipc,3,2.8755724,2.7284633,3.0108381
+B1-050,B1,cached_spsc,push,1,0,131072,131072,1,64,physical,0,2H,,0,core,0,,cpu_core/cycles/u_per_op,5,87.0497665,83.5662003,95.2697372
+B1-050,B1,cached_spsc,push,1,0,131072,131072,1,64,physical,0,2H,,0,core,0,,cpu_core/instructions/u_per_op,5,215.2137604,212.4722977,223.6155548
+B1-050,B1,cached_spsc,push,1,0,131072,131072,1,64,physical,0,2H,,0,core,0,,ipc,5,2.5116172,2.3471835,2.5493231
+B1-051,B1,cached_spsc,pop,0,1,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/cycles/u_per_op,4,47.9285278,43.5013733,52.5255356
+B1-051,B1,cached_spsc,pop,0,1,131072,131072,1,8,physical,0,2H,,1,core,0,,cpu_core/instructions/u_per_op,4,147.3000717,131.2530441,149.0835876
+B1-051,B1,cached_spsc,pop,0,1,131072,131072,1,8,physical,0,2H,,1,core,0,,ipc,4,2.9006745,2.8149784,3.4271007
+B1-052,B1,cached_spsc,pop,0,1,131072,131072,1,64,physical,0,2H,,0,core,0,,cpu_core/cycles/u_per_op,5,84.7658844,77.6377716,101.6083374
+B1-052,B1,cached_spsc,pop,0,1,131072,131072,1,64,physical,0,2H,,0,core,0,,cpu_core/instructions/u_per_op,5,212.23806,201.251442,219.0034637
+B1-052,B1,cached_spsc,pop,0,1,131072,131072,1,64,physical,0,2H,,0,core,0,,ipc,5,2.4673325,2.0138944,2.8208365
+B5-248,B5,basic_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,branch_miss_percent,5,1.0480441,0.9253017,1.1729642
+B5-248,B5,basic_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branch-misses/u_per_op,5,0.1675644,0.1472397,0.1843872
+B5-248,B5,basic_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branches/u_per_op,5,15.782547,15.2706985,15.9882965
+B5-248,B5,basic_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/cycles/u_per_op,5,61.7373276,58.1422424,69.2086182
+B5-248,B5,basic_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0057907,0.0052261,0.00634
+B5-248,B5,basic_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.0117645,0.0101852,0.0122833
+B5-248,B5,basic_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/instructions/u_per_op,5,88.8962479,86.2816162,90.2356415
+B5-248,B5,basic_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.0877151,0.0780029,0.1125717
+B5-248,B5,basic_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,0.5923157,0.536087,0.6615982
+B5-248,B5,basic_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_hit/u_per_op,5,26.8440857,26.163826,26.9845047
+B5-248,B5,basic_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_miss/u_per_op,5,0.1906509,0.183754,0.194458
+B5-248,B5,basic_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,ipc,5,1.3975599,1.2723673,1.5519808
+B5-248,B5,basic_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,l1_retired_miss_percent,5,0.7099818,0.6944961,0.7191882
+B5-248,B5,basic_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,llc_miss_percent,5,15.0015754,12.4831348,19.0053583
+B5-250,B5,basic_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,branch_miss_percent,5,0.4533328,0.4471561,0.5045377
+B5-250,B5,basic_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branch-misses/u_per_op,5,0.0531998,0.052536,0.0603905
+B5-250,B5,basic_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branches/u_per_op,5,11.7694187,11.616188,11.9694672
+B5-250,B5,basic_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/cycles/u_per_op,5,39.3257141,38.4980259,62.9232864
+B5-250,B5,basic_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0024414,0.0016918,0.0032063
+B5-250,B5,basic_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.0208817,0.0014362,0.0216904
+B5-250,B5,basic_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/instructions/u_per_op,5,67.419529,67.0120564,67.8351955
+B5-250,B5,basic_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.0908794,0.0801048,0.1304131
+B5-250,B5,basic_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,0.5398655,0.5269794,0.7409515
+B5-250,B5,basic_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_hit/u_per_op,5,20.797987,20.540741,21.0905361
+B5-250,B5,basic_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_miss/u_per_op,5,0.0707512,0.0494595,0.0901203
+B5-250,B5,basic_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,ipc,5,1.7084681,1.0714559,1.7574265
+B5-250,B5,basic_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,l1_retired_miss_percent,5,0.3405053,0.236659,0.4254841
+B5-250,B5,basic_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,llc_miss_percent,5,14.8379233,12.1344653,24.5566274
+B5-252,B5,basic_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,branch_miss_percent,5,0.2235195,0.1990454,0.3195275
+B5-252,B5,basic_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branch-misses/u_per_op,5,0.0234185,0.0208455,0.0334706
+B5-252,B5,basic_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branches/u_per_op,5,10.4750382,10.4689902,10.4772581
+B5-252,B5,basic_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/cycles/u_per_op,5,36.055263,33.8307432,49.3341805
+B5-252,B5,basic_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0005863,0.0005305,0.000682
+B5-252,B5,basic_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.018272,0.0126761,0.0206529
+B5-252,B5,basic_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/instructions/u_per_op,5,59.6632603,59.4816955,59.7249939
+B5-252,B5,basic_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.176622,0.1714324,0.1952401
+B5-252,B5,basic_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,0.4994043,0.4900095,0.5504487
+B5-252,B5,basic_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_hit/u_per_op,5,18.8974143,18.7625561,18.9043345
+B5-252,B5,basic_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_miss/u_per_op,5,0.0525901,0.0499231,0.0552654
+B5-252,B5,basic_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,ipc,5,1.6564848,1.2056893,1.7635863
+B5-252,B5,basic_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,l1_retired_miss_percent,5,0.2795096,0.2634833,0.2920071
+B5-252,B5,basic_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,llc_miss_percent,5,35.4692736,32.016896,37.2895565
+B5-253,B5,basic_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,branch_miss_percent,5,1.028082,0.8073888,1.3353034
+B5-253,B5,basic_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branch-misses/u_per_op,5,0.1986694,0.1559372,0.2586975
+B5-253,B5,basic_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branches/u_per_op,5,19.3242798,19.1800385,19.7600174
+B5-253,B5,basic_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/cycles/u_per_op,5,210.4086914,181.3893967,231.6181717
+B5-253,B5,basic_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0057526,0.0054169,0.0092926
+B5-253,B5,basic_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.0082703,0.0078812,0.0083389
+B5-253,B5,basic_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/instructions/u_per_op,5,135.9047928,131.2863998,136.7310333
+B5-253,B5,basic_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.0965042,0.0518417,0.104248
+B5-253,B5,basic_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,2.4563065,2.2604141,2.5051117
+B5-253,B5,basic_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_hit/u_per_op,5,37.1419067,36.7513962,37.8820877
+B5-253,B5,basic_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_miss/u_per_op,5,0.3802948,0.3161697,0.4006271
+B5-253,B5,basic_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,ipc,5,0.639667,0.5903295,0.7237821
+B5-253,B5,basic_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,l1_retired_miss_percent,5,1.0135194,0.8277072,1.0611282
+B5-253,B5,basic_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,llc_miss_percent,5,3.8879245,2.2934619,4.2440977
+B5-255,B5,basic_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,branch_miss_percent,5,0.9231194,0.7865372,2.3363743
+B5-255,B5,basic_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branch-misses/u_per_op,5,0.1777267,0.1524582,0.5013046
+B5-255,B5,basic_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branches/u_per_op,5,19.3834686,19.1296692,21.4565201
+B5-255,B5,basic_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/cycles/u_per_op,5,126.1108932,102.4927292,135.6502609
+B5-255,B5,basic_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0061035,0.0058441,0.0068359
+B5-255,B5,basic_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.0976105,0.0182266,0.0999146
+B5-255,B5,basic_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/instructions/u_per_op,5,136.2446442,131.8947983,141.52491
+B5-255,B5,basic_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.3681488,0.3126526,0.3898544
+B5-255,B5,basic_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,1.890976,1.7433167,2.0626831
+B5-255,B5,basic_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_hit/u_per_op,5,37.5010529,35.9172516,37.955307
+B5-255,B5,basic_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_miss/u_per_op,5,0.239769,0.2233353,0.2765045
+B5-255,B5,basic_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,ipc,5,1.0803559,0.975864,1.2868698
+B5-255,B5,basic_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,l1_retired_miss_percent,5,0.6344924,0.5849744,0.731928
+B5-255,B5,basic_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,llc_miss_percent,5,18.9130869,16.5339272,21.4599562
+B5-257,B5,basic_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,branch_miss_percent,5,0.584878,0.3411058,0.6737653
+B5-257,B5,basic_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branch-misses/u_per_op,5,0.0860524,0.0500383,0.0990777
+B5-257,B5,basic_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branches/u_per_op,5,14.7091522,14.669446,14.712883
+B5-257,B5,basic_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/cycles/u_per_op,5,118.867033,109.0880151,128.1875243
+B5-257,B5,basic_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0005875,0.0005555,0.001132
+B5-257,B5,basic_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.0881457,0.0379205,0.0927944
+B5-257,B5,basic_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/instructions/u_per_op,5,110.5533752,110.456387,110.7035327
+B5-257,B5,basic_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.4529986,0.3855319,0.4706144
+B5-257,B5,basic_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,1.8535299,1.756608,2.5920606
+B5-257,B5,basic_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_hit/u_per_op,5,30.942287,30.7868624,31.3024664
+B5-257,B5,basic_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_miss/u_per_op,5,0.1282897,0.0905695,0.1710382
+B5-257,B5,basic_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,ipc,5,0.9293194,0.8616781,1.0146243
+B5-257,B5,basic_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,l1_retired_miss_percent,5,0.4123794,0.2885019,0.5501354
+B5-257,B5,basic_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,llc_miss_percent,5,25.005536,14.8735684,26.0225386
+B5-263,B5,basic_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,cpu_core/cycles/u_per_op,5,57.8005753,53.3834381,62.2426758
+B5-263,B5,basic_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0059891,0.0056763,0.0065079
+B5-263,B5,basic_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.1006546,0.0161819,0.1036224
+B5-263,B5,basic_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,cpu_core/instructions/u_per_op,5,136.0323639,134.3110123,140.747551
+B5-263,B5,basic_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,cpu_core/longest_lat_cache.miss/u_per_op,4,0.349762,0.3041534,0.3856659
+B5-263,B5,basic_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,cpu_core/longest_lat_cache.reference/u_per_op,4,1.5885391,1.2914352,1.7116089
+B5-263,B5,basic_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,ipc,5,2.3236968,2.1980315,2.6365396
+B5-263,B5,basic_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,llc_miss_percent,4,21.5390694,19.2471818,28.8791346
+B5-264,B5,basic_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,cpu_core/cycles/u_per_op,5,49.1477299,48.2482901,54.5161343
+B5-264,B5,basic_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0005331,0.0005097,0.0006156
+B5-264,B5,basic_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.0906863,0.0694208,0.0937228
+B5-264,B5,basic_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,cpu_core/instructions/u_per_op,5,101.3869233,101.3175793,101.6026855
+B5-264,B5,basic_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.954329,0.9403687,1.0135775
+B5-264,B5,basic_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,1.227232,1.2199149,1.2559481
+B5-264,B5,basic_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,ipc,5,2.0629015,1.8637145,2.1011938
+B5-264,B5,basic_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,llc_miss_percent,5,77.7627237,75.2993834,83.0859145
+B5-265,B5,padded_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,branch_miss_percent,5,0.9677559,0.9405187,1.0215958
+B5-265,B5,padded_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branch-misses/u_per_op,5,0.1505203,0.1480789,0.1614609
+B5-265,B5,padded_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branches/u_per_op,5,15.8047714,15.5535431,16.0541229
+B5-265,B5,padded_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/cycles/u_per_op,5,58.5124893,50.6134872,63.5163422
+B5-265,B5,padded_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0061264,0.0059814,0.0081406
+B5-265,B5,padded_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.0131226,0.0125885,0.0159302
+B5-265,B5,padded_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/instructions/u_per_op,5,90.9235077,81.7489243,92.4067001
+B5-265,B5,padded_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.1028214,0.055275,0.1357117
+B5-265,B5,padded_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,0.653862,0.6083374,0.7281799
+B5-265,B5,padded_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_hit/u_per_op,4,27.1165009,24.0599365,27.2667313
+B5-265,B5,padded_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_miss/u_per_op,4,0.2214851,0.2009583,0.2482986
+B5-265,B5,padded_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,ipc,5,1.5539162,1.4548492,1.6154829
+B5-265,B5,padded_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,l1_retired_miss_percent,4,0.8235571,0.8015254,0.902411
+B5-265,B5,padded_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,llc_miss_percent,5,14.1203219,8.4536131,18.8756128
+B5-267,B5,padded_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,branch_miss_percent,5,0.4097501,0.3289766,0.5414864
+B5-267,B5,padded_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branch-misses/u_per_op,5,0.0487595,0.0388908,0.0644932
+B5-267,B5,padded_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branches/u_per_op,5,11.8444729,11.7902031,11.9103966
+B5-267,B5,padded_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/cycles/u_per_op,5,42.029604,37.0007801,43.0629406
+B5-267,B5,padded_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0020599,0.001997,0.0022659
+B5-267,B5,padded_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.0195961,0.0013866,0.0201168
+B5-267,B5,padded_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/instructions/u_per_op,5,68.2656517,65.8655643,68.5555077
+B5-267,B5,padded_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.1027527,0.0836487,0.1120949
+B5-267,B5,padded_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,0.5943985,0.5734386,0.6656189
+B5-267,B5,padded_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_hit/u_per_op,5,20.9685173,20.7580967,20.9818687
+B5-267,B5,padded_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_miss/u_per_op,5,0.113121,0.0742798,0.1176682
+B5-267,B5,padded_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,ipc,5,1.6163638,1.5919839,1.7801129
+B5-267,B5,padded_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,l1_retired_miss_percent,5,0.5365856,0.3544416,0.5576812
+B5-267,B5,padded_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,llc_miss_percent,5,17.5319925,12.9067954,18.9355861
+B5-269,B5,padded_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,branch_miss_percent,5,0.1332821,0.0847578,0.1522145
+B5-269,B5,padded_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branch-misses/u_per_op,5,0.0139047,0.0088425,0.0159241
+B5-269,B5,padded_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branches/u_per_op,5,10.4588139,10.4325241,10.4839346
+B5-269,B5,padded_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/cycles/u_per_op,5,35.1293023,32.4362941,36.4553899
+B5-269,B5,padded_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0005951,0.0004841,0.0007626
+B5-269,B5,padded_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.0203166,0.0076389,0.0210663
+B5-269,B5,padded_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/instructions/u_per_op,5,60.6988064,60.6388391,60.7639655
+B5-269,B5,padded_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.1761266,0.170581,0.1866382
+B5-269,B5,padded_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,0.5349878,0.506283,0.5405366
+B5-269,B5,padded_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_hit/u_per_op,5,18.9091566,18.7870517,18.9633436
+B5-269,B5,padded_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_miss/u_per_op,5,0.0801336,0.069069,0.087298
+B5-269,B5,padded_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,ipc,5,1.7297231,1.6653928,1.8710828
+B5-269,B5,padded_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,l1_retired_miss_percent,5,0.4225268,0.3639383,0.458242
+B5-269,B5,padded_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,llc_miss_percent,5,32.7353212,31.9353828,35.685859
+B5-270,B5,padded_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,branch_miss_percent,5,1.1240728,0.9832945,1.2649858
+B5-270,B5,padded_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branch-misses/u_per_op,5,0.2164001,0.1884079,0.2351303
+B5-270,B5,padded_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branches/u_per_op,5,19.2514343,18.5875854,19.3399124
+B5-270,B5,padded_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/cycles/u_per_op,5,172.2771225,169.5016327,183.7089996
+B5-270,B5,padded_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0065842,0.0051346,0.0072861
+B5-270,B5,padded_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.0095062,0.0089951,0.0100479
+B5-270,B5,padded_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/instructions/u_per_op,5,130.7536392,130.6804962,136.9206009
+B5-270,B5,padded_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.0995865,0.0567932,0.1121063
+B5-270,B5,padded_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,2.437233,2.0613556,2.5819702
+B5-270,B5,padded_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_hit/u_per_op,5,37.1505814,37.1114273,38.0215759
+B5-270,B5,padded_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_miss/u_per_op,5,0.514534,0.4209671,0.5261841
+B5-270,B5,padded_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,ipc,5,0.770969,0.7117432,0.7947695
+B5-270,B5,padded_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,l1_retired_miss_percent,5,1.3660757,1.1209784,1.3938167
+B5-270,B5,padded_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,llc_miss_percent,5,4.4036715,2.1996076,4.7578335
+B5-272,B5,padded_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,branch_miss_percent,5,1.0834457,0.9272443,1.3161262
+B5-272,B5,padded_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branch-misses/u_per_op,5,0.2144318,0.1791687,0.2609177
+B5-272,B5,padded_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branches/u_per_op,5,19.6083069,19.2726746,19.8246689
+B5-272,B5,padded_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/cycles/u_per_op,5,122.1018372,113.4229202,142.2490692
+B5-272,B5,padded_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0065765,0.005928,0.0072632
+B5-272,B5,padded_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.1006775,0.0908661,0.1068344
+B5-272,B5,padded_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/instructions/u_per_op,5,138.6298904,131.9924545,140.4039841
+B5-272,B5,padded_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.3807983,0.2715149,0.4696198
+B5-272,B5,padded_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,2.056282,1.8694,2.3444672
+B5-272,B5,padded_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_hit/u_per_op,5,37.3731689,36.2688599,37.9369354
+B5-272,B5,padded_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_miss/u_per_op,5,0.3419418,0.321579,0.3553925
+B5-272,B5,padded_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,ipc,5,1.081003,0.973137,1.2378802
+B5-272,B5,padded_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,l1_retired_miss_percent,5,0.9161576,0.8523333,0.9281036
+B5-272,B5,padded_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,llc_miss_percent,5,17.326224,14.195157,22.8382946
+B5-274,B5,padded_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,branch_miss_percent,5,0.405144,0.2911061,0.5061104
+B5-274,B5,padded_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branch-misses/u_per_op,5,0.0596352,0.0427856,0.0745745
+B5-274,B5,padded_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branches/u_per_op,5,14.7194963,14.6730204,14.7618017
+B5-274,B5,padded_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/cycles/u_per_op,5,103.4639816,89.3623753,109.4441123
+B5-274,B5,padded_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0006056,0.0005908,0.0017953
+B5-274,B5,padded_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.0948286,0.0763521,0.0975256
+B5-274,B5,padded_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/instructions/u_per_op,5,110.0487504,109.9857302,110.3357744
+B5-274,B5,padded_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.4647079,0.4373035,0.5149074
+B5-274,B5,padded_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,1.9095955,1.81708,1.934329
+B5-274,B5,padded_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_hit/u_per_op,5,30.6203389,30.0113835,30.663475
+B5-274,B5,padded_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_miss/u_per_op,5,0.2027373,0.1930685,0.4287992
+B5-274,B5,padded_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,ipc,5,1.0634615,1.0057168,1.2347006
+B5-274,B5,padded_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,l1_retired_miss_percent,5,0.6577453,0.6264255,1.4086616
+B5-274,B5,padded_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,llc_miss_percent,5,24.9477952,22.6657486,27.8611791
+B5-280,B5,padded_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,cpu_core/cycles/u_per_op,4,55.2340202,53.6411819,56.2133408
+B5-280,B5,padded_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0058365,0.0054169,0.006485
+B5-280,B5,padded_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.098526,0.0179062,0.099411
+B5-280,B5,padded_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,cpu_core/instructions/u_per_op,4,133.676445,132.0658035,137.2756042
+B5-280,B5,padded_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.4216309,0.3002014,0.4893875
+B5-280,B5,padded_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,1.3613434,1.2822647,1.4065704
+B5-280,B5,padded_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,ipc,4,2.4240879,2.3814435,2.5175483
+B5-280,B5,padded_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,llc_miss_percent,5,31.6686736,23.1219443,35.9488662
+B5-281,B5,padded_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,cpu_core/cycles/u_per_op,5,49.3012438,41.3056169,53.3205829
+B5-281,B5,padded_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0005298,0.0004978,0.0005417
+B5-281,B5,padded_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.0483031,0.0314374,0.0931625
+B5-281,B5,padded_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,cpu_core/instructions/u_per_op,5,101.0024905,100.1816936,101.0940232
+B5-281,B5,padded_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,1.0079827,0.9496245,1.0459576
+B5-281,B5,padded_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,1.2397275,1.2277765,1.3133707
+B5-281,B5,padded_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,ipc,5,2.0320318,1.8942935,2.4474643
+B5-281,B5,padded_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,llc_miss_percent,5,79.6391728,76.4464425,82.9047232
+B5-282,B5,cached_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,branch_miss_percent,4,1.1281376,1.0300402,1.4982501
+B5-282,B5,cached_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branch-misses/u_per_op,4,0.1646843,0.161026,0.2322845
+B5-282,B5,cached_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branches/u_per_op,4,14.914257,14.3225174,16.2336807
+B5-282,B5,cached_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/cycles/u_per_op,5,45.8670959,42.1101227,58.0207748
+B5-282,B5,cached_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0062561,0.0057526,0.0065155
+B5-282,B5,cached_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.0109634,0.0102844,0.012352
+B5-282,B5,cached_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/instructions/u_per_op,5,89.6500473,86.6597061,90.992836
+B5-282,B5,cached_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.miss/u_per_op,4,0.0787773,0.052063,0.0839691
+B5-282,B5,cached_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.reference/u_per_op,4,0.5574837,0.5464783,0.6431351
+B5-282,B5,cached_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_hit/u_per_op,5,25.9450302,23.2133865,26.4311142
+B5-282,B5,cached_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_miss/u_per_op,5,0.2007599,0.1824875,0.211174
+B5-282,B5,cached_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,ipc,5,1.9838369,1.4935979,2.1268192
+B5-282,B5,cached_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,l1_retired_miss_percent,5,0.7919946,0.725831,0.8010253
+B5-282,B5,cached_spsc,transfer,1,1,65536,1024,1024,8,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,llc_miss_percent,4,13.5848959,9.5270006,14.1485914
+B5-284,B5,cached_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,branch_miss_percent,5,0.4087979,0.3744772,0.4611549
+B5-284,B5,cached_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branch-misses/u_per_op,5,0.0489864,0.0444717,0.0553169
+B5-284,B5,cached_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branches/u_per_op,5,11.9946518,11.8756886,12.0407143
+B5-284,B5,cached_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/cycles/u_per_op,5,31.3373833,30.7597485,32.2661724
+B5-284,B5,cached_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0022411,0.0018749,0.0027847
+B5-284,B5,cached_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.0192719,0.0185871,0.0203209
+B5-284,B5,cached_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/instructions/u_per_op,5,66.0902386,63.89855,66.5880814
+B5-284,B5,cached_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.1429729,0.07444,0.1910191
+B5-284,B5,cached_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,0.5143623,0.4829903,0.6605892
+B5-284,B5,cached_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_hit/u_per_op,5,20.052969,19.251152,20.5072193
+B5-284,B5,cached_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_miss/u_per_op,5,0.1248512,0.0685234,0.1281166
+B5-284,B5,cached_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,ipc,5,2.1248769,2.0267499,2.139771
+B5-284,B5,cached_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,l1_retired_miss_percent,5,0.6238301,0.3330301,0.637034
+B5-284,B5,cached_spsc,transfer,1,1,262144,262144,1024,8,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,llc_miss_percent,5,29.4746321,11.5629268,39.5492564
+B5-286,B5,cached_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,branch_miss_percent,5,0.1399536,0.1264068,0.1827199
+B5-286,B5,cached_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branch-misses/u_per_op,5,0.014652,0.0132445,0.0192255
+B5-286,B5,cached_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branches/u_per_op,5,10.4810284,10.4691912,10.5218328
+B5-286,B5,cached_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/cycles/u_per_op,5,26.6134745,25.7841271,27.5936813
+B5-286,B5,cached_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0004163,0.0003526,0.0005795
+B5-286,B5,cached_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.0184069,0.0150354,0.0193589
+B5-286,B5,cached_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/instructions/u_per_op,5,58.2402339,58.196515,58.28684
+B5-286,B5,cached_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.1985365,0.1951737,0.2029461
+B5-286,B5,cached_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,0.4511654,0.4486299,0.4838269
+B5-286,B5,cached_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_hit/u_per_op,5,18.0387778,18.0142014,18.0428338
+B5-286,B5,cached_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_miss/u_per_op,5,0.0902675,0.0879569,0.091068
+B5-286,B5,cached_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,ipc,5,2.1874558,2.1123256,2.2570675
+B5-286,B5,cached_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,l1_retired_miss_percent,5,0.4979167,0.4852206,0.5029918
+B5-286,B5,cached_spsc,transfer,1,1,4194304,4194304,1024,8,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,llc_miss_percent,5,43.459036,41.9007972,45.2368615
+B5-287,B5,cached_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,branch_miss_percent,5,1.7357855,1.5235388,1.8323549
+B5-287,B5,cached_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branch-misses/u_per_op,5,0.3388367,0.2964935,0.3568115
+B5-287,B5,cached_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branches/u_per_op,5,19.4728394,18.7754974,19.6689224
+B5-287,B5,cached_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/cycles/u_per_op,5,182.9312057,162.428978,196.3658524
+B5-287,B5,cached_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0060425,0.0054703,0.0068054
+B5-287,B5,cached_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.0074463,0.0072556,0.0078278
+B5-287,B5,cached_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/instructions/u_per_op,5,132.7022324,128.9651108,135.2541885
+B5-287,B5,cached_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.0903473,0.0507812,0.0925217
+B5-287,B5,cached_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,2.2597885,2.2012329,2.3386459
+B5-287,B5,cached_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_hit/u_per_op,5,35.7974091,35.5685425,35.9266281
+B5-287,B5,cached_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_miss/u_per_op,5,0.6023865,0.4722366,0.623848
+B5-287,B5,cached_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,ipc,5,0.7301724,0.6757908,0.7939785
+B5-287,B5,cached_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,l1_retired_miss_percent,5,1.663129,1.2997578,1.7236992
+B5-287,B5,cached_spsc,transfer,1,1,65536,256,256,64,physical,"0,2",2H,16KiB,0,core;cache;l1;tlb;branches,0,,llc_miss_percent,5,3.9556442,2.1713954,4.1453027
+B5-289,B5,cached_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,branch_miss_percent,5,0.904285,0.8595477,1.0559037
+B5-289,B5,cached_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branch-misses/u_per_op,5,0.1790161,0.1693115,0.207016
+B5-289,B5,cached_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branches/u_per_op,5,19.6977463,18.6107101,19.8677216
+B5-289,B5,cached_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/cycles/u_per_op,5,81.9056015,77.3626022,87.1056519
+B5-289,B5,cached_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0065918,0.0059738,0.0070648
+B5-289,B5,cached_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.096489,0.0164795,0.1007919
+B5-289,B5,cached_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/instructions/u_per_op,5,136.2251511,128.6298294,138.0002213
+B5-289,B5,cached_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.3696518,0.3398361,0.443779
+B5-289,B5,cached_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,1.8797531,1.6086731,2.2619171
+B5-289,B5,cached_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_hit/u_per_op,5,36.9837799,34.6029053,37.2664566
+B5-289,B5,cached_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_miss/u_per_op,5,0.2805481,0.2525482,0.3142242
+B5-289,B5,cached_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,ipc,5,1.5813792,1.5704644,1.7838105
+B5-289,B5,cached_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,l1_retired_miss_percent,5,0.7649413,0.6731208,0.8593193
+B5-289,B5,cached_spsc,transfer,1,1,65536,65536,1024,64,physical,"0,2",2H,4096KiB,0,core;cache;l1;tlb;branches,0,,llc_miss_percent,5,19.6649119,18.8962681,21.1252442
+B5-291,B5,cached_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,branch_miss_percent,5,0.3367608,0.2983964,0.8682538
+B5-291,B5,cached_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branch-misses/u_per_op,5,0.0494089,0.0439529,0.1286731
+B5-291,B5,cached_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/branches/u_per_op,5,14.7392073,14.6718116,14.8265171
+B5-291,B5,cached_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/cycles/u_per_op,5,81.1734972,67.6933618,106.6745486
+B5-291,B5,cached_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0006084,0.0005283,0.000946
+B5-291,B5,cached_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.0904732,0.0015526,0.093492
+B5-291,B5,cached_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/instructions/u_per_op,5,107.8194356,107.2561522,108.3025093
+B5-291,B5,cached_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.4958811,0.4878931,0.5181584
+B5-291,B5,cached_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,1.8028812,1.6635017,1.9940391
+B5-291,B5,cached_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_hit/u_per_op,5,29.6329327,29.3554983,29.7735147
+B5-291,B5,cached_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,cpu_core/mem_load_retired.l1_miss/u_per_op,5,0.1895003,0.1658764,0.3911858
+B5-291,B5,cached_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,ipc,5,1.3213198,1.015261,1.5927623
+B5-291,B5,cached_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,l1_retired_miss_percent,5,0.6363252,0.5566544,1.3150567
+B5-291,B5,cached_spsc,transfer,1,1,1048576,1048576,1024,64,physical,"0,2",2H,65536KiB,0,core;cache;l1;tlb;branches,0,,llc_miss_percent,5,27.0618549,24.8681729,31.1486561
+B5-297,B5,cached_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,cpu_core/cycles/u_per_op,5,56.3355789,52.6687164,62.4775543
+B5-297,B5,cached_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,4,0.0055885,0.0054703,0.0062714
+B5-297,B5,cached_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,4,0.1001968,0.0947495,0.1012497
+B5-297,B5,cached_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,cpu_core/instructions/u_per_op,5,131.9791031,119.0062485,133.6726685
+B5-297,B5,cached_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.4382706,0.3916016,0.6741409
+B5-297,B5,cached_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,1.3978729,1.3649063,1.7300186
+B5-297,B5,cached_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,ipc,5,2.2779151,2.1124243,2.5071721
+B5-297,B5,cached_spsc,burst,1,0,65536,65536,32768,64,physical,0,2H,4096KiB deep,0,core;cache;tlb,0,,llc_miss_percent,5,31.352676,22.6356849,48.5566699
+B5-298,B5,cached_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,cpu_core/cycles/u_per_op,5,50.3872323,46.8782392,56.2344179
+B5-298,B5,cached_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,cpu_core/dtlb_load_misses.walk_completed/u_per_op,5,0.0005445,0.0005326,0.0005589
+B5-298,B5,cached_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,cpu_core/dtlb_store_misses.walk_completed/u_per_op,5,0.0930877,0.06285,0.0938611
+B5-298,B5,cached_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,cpu_core/instructions/u_per_op,5,98.3162446,98.2576199,98.5845647
+B5-298,B5,cached_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,cpu_core/longest_lat_cache.miss/u_per_op,5,0.9926562,0.9694805,1.0313706
+B5-298,B5,cached_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,cpu_core/longest_lat_cache.reference/u_per_op,5,1.2512546,1.227612,1.2911797
+B5-298,B5,cached_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,ipc,5,1.9512134,1.7531001,2.1026536
+B5-298,B5,cached_spsc,burst,1,0,1048576,1048576,524288,64,physical,0,2H,65536KiB deep,0,core;cache;tlb,0,,llc_miss_percent,5,79.8781668,76.7302972,82.2039114
+B7-309,B7,mutex_stack,transfer,1,1,32768,0,1024,8,single,"0,0",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0044708,0.0044708,0.0044861
+B7-310,B7,mutex_stack,transfer,2,2,32768,0,1024,8,single,"0,0,0,0",2H,churn 2P2C,1,software,0,,page-faults:u_per_op,5,0.0045624,0.0045319,0.0045776
+B7-311,B7,mutex_stack,transfer,1,1,32768,0,1024,8,smt,"0,1",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0044098,0.0043793,0.0044861
+B7-312,B7,mutex_stack,transfer,1,1,32768,0,1024,8,physical,"0,2",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0044403,0.0043945,0.0045013
+B7-313,B7,mutex_stack,transfer,2,2,32768,0,1024,8,physical,"0,2,4,6",2H,churn 2P2C,1,software,0,,page-faults:u_per_op,5,0.0046234,0.0045624,0.0046692
+B7-314,B7,mutex_stack,transfer,2,2,32768,0,1024,8,oversub,"0,2,0,2",2H,churn 2P2C,1,software,0,,page-faults:u_per_op,5,0.0046082,0.0045929,0.0046539
+B7-315,B7,mutex_stack,transfer,1,1,32768,0,1024,8,unpinned,"-1,-1",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0035706,0.0035553,0.0036163
+B7-316,B7,mutex_stack,transfer,2,2,32768,0,1024,8,unpinned,"-1,-1,-1,-1",2H,churn 2P2C,1,software,0,,page-faults:u_per_op,5,0.0037231,0.0036926,0.0037537
+B7-317,B7,hazard_queue,transfer,1,1,32768,0,1024,8,single,"0,0",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0052338,0.0052185,0.0052795
+B7-318,B7,hazard_queue,transfer,2,2,32768,0,1024,8,single,"0,0,0,0",2H,churn 2P2C,1,software,0,,page-faults:u_per_op,5,0.0054016,0.0053864,0.0054169
+B7-319,B7,hazard_queue,transfer,1,1,32768,0,1024,8,smt,"0,1",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0052338,0.005188,0.0052643
+B7-320,B7,hazard_queue,transfer,1,1,32768,0,1024,8,physical,"0,2",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0052795,0.0052032,0.0052795
+B7-321,B7,hazard_queue,transfer,2,2,32768,0,1024,8,physical,"0,2,4,6",2H,churn 2P2C,1,software,0,,page-faults:u_per_op,5,0.0054474,0.0054016,0.0054779
+B7-322,B7,hazard_queue,transfer,2,2,32768,0,1024,8,oversub,"0,2,0,2",2H,churn 2P2C,1,software,0,,page-faults:u_per_op,5,0.0054779,0.0054626,0.0055084
+B7-323,B7,hazard_queue,transfer,1,1,32768,0,1024,8,unpinned,"-1,-1",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0043945,0.0043793,0.0044403
+B7-324,B7,hazard_queue,transfer,2,2,32768,0,1024,8,unpinned,"-1,-1,-1,-1",2H,churn 2P2C,1,software,0,,page-faults:u_per_op,5,0.0045929,0.0045624,0.0046082
+B7-325,B7,mpmc_ring,transfer,1,1,32768,4096,1024,8,single,"0,0",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0046997,0.0046692,0.004715
+B7-326,B7,mpmc_ring,transfer,2,2,32768,4096,1024,8,single,"0,0,0,0",2H,churn 2P2C,1,software,0,,page-faults:u_per_op,5,0.004776,0.0047455,0.0048065
+B7-327,B7,mpmc_ring,transfer,1,1,32768,4096,1024,8,smt,"0,1",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0046844,0.0046539,0.004715
+B7-328,B7,mpmc_ring,transfer,1,1,32768,4096,1024,8,physical,"0,2",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0047302,0.0046997,0.0047455
+B7-329,B7,mpmc_ring,transfer,2,2,32768,4096,1024,8,physical,"0,2,4,6",2H,churn 2P2C,1,software,0,,page-faults:u_per_op,5,0.004837,0.0048218,0.0048828
+B7-330,B7,mpmc_ring,transfer,2,2,32768,4096,1024,8,oversub,"0,2,0,2",2H,churn 2P2C,1,software,0,,page-faults:u_per_op,5,0.0048065,0.0047607,0.0048523
+B7-331,B7,mpmc_ring,transfer,1,1,32768,4096,1024,8,unpinned,"-1,-1",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.00383,0.0037994,0.0038605
+B7-332,B7,mpmc_ring,transfer,2,2,32768,4096,1024,8,unpinned,"-1,-1,-1,-1",2H,churn 2P2C,1,software,0,,page-faults:u_per_op,5,0.003952,0.0039215,0.0040131
+B7-333,B7,basic_spsc,transfer,1,1,32768,4096,1024,8,single,"0,0",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0045776,0.0045776,0.0045929
+B7-334,B7,basic_spsc,transfer,1,1,32768,4096,1024,8,smt,"0,1",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0045929,0.0045624,0.0046234
+B7-335,B7,basic_spsc,transfer,1,1,32768,4096,1024,8,physical,"0,2",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0045929,0.0045471,0.0046234
+B7-336,B7,basic_spsc,transfer,1,1,32768,4096,1024,8,unpinned,"-1,-1",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0036926,0.0036621,0.0037537
+B7-337,B7,padded_spsc,transfer,1,1,32768,4096,1024,8,single,"0,0",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0045776,0.0045624,0.0046234
+B7-338,B7,padded_spsc,transfer,1,1,32768,4096,1024,8,smt,"0,1",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0045929,0.0045776,0.0046234
+B7-339,B7,padded_spsc,transfer,1,1,32768,4096,1024,8,physical,"0,2",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0045776,0.0045624,0.0046082
+B7-340,B7,padded_spsc,transfer,1,1,32768,4096,1024,8,unpinned,"-1,-1",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0037079,0.0036926,0.0037537
+B7-341,B7,cached_spsc,transfer,1,1,32768,4096,1024,8,single,"0,0",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0045471,0.0045319,0.0046082
+B7-342,B7,cached_spsc,transfer,1,1,32768,4096,1024,8,smt,"0,1",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0045776,0.0045471,0.0045929
+B7-343,B7,cached_spsc,transfer,1,1,32768,4096,1024,8,physical,"0,2",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0045929,0.0045624,0.0046082
+B7-344,B7,cached_spsc,transfer,1,1,32768,4096,1024,8,unpinned,"-1,-1",2H,churn 1P1C,1,software,0,,page-faults:u_per_op,5,0.0036774,0.0036621,0.0037079
+B7-345,B7,mutex_stack,push,4,0,32768,0,1,8,single,"0,0,0,0",2H,push 4W,1,software,0,,page-faults:u_per_op,5,0.01474,0.0147095,0.01474
+B7-346,B7,hazard_queue,pop,0,4,32768,0,1,8,single,"0,0,0,0",2H,pop 4W,1,software,0,,page-faults:u_per_op,5,0.0179443,0.0179138,0.0180054
+B7-347,B7,mpmc_ring,mix,4,0,32768,4096,1,8,single,"0,0,0,0",2H,mix 4W,1,software,0,,page-faults:u_per_op,5,0.0048218,0.0047913,0.0048523
+B7-348,B7,mutex_stack,push,4,0,32768,0,1,8,physical,"0,2,4,6",2H,push 4W,1,software,0,,page-faults:u_per_op,5,0.0148926,0.0148315,0.0149536
+B7-349,B7,hazard_queue,pop,0,4,32768,0,1,8,physical,"0,2,4,6",2H,pop 4W,1,software,0,,page-faults:u_per_op,5,0.0180969,0.0180359,0.018219
+B7-350,B7,mpmc_ring,mix,4,0,32768,4096,1,8,physical,"0,2,4,6",2H,mix 4W,1,software,0,,page-faults:u_per_op,5,0.0048828,0.0048523,0.0049133
+B7-351,B7,mutex_stack,push,4,0,32768,0,1,8,oversub,"0,2,0,2",2H,push 4W,1,software,0,,page-faults:u_per_op,5,0.0147705,0.01474,0.014801
+B7-352,B7,hazard_queue,pop,0,4,32768,0,1,8,oversub,"0,2,0,2",2H,pop 4W,1,software,0,,page-faults:u_per_op,5,0.0180054,0.0179749,0.0180969
+B7-353,B7,mpmc_ring,mix,4,0,32768,4096,1,8,oversub,"0,2,0,2",2H,mix 4W,1,software,0,,page-faults:u_per_op,5,0.0048218,0.0048218,0.0048523
+B7-354,B7,mutex_stack,push,4,0,32768,0,1,8,unpinned,"-1,-1,-1,-1",2H,push 4W,1,software,0,,page-faults:u_per_op,5,0.0131531,0.0130615,0.0132141
+B7-355,B7,hazard_queue,pop,0,4,32768,0,1,8,unpinned,"-1,-1,-1,-1",2H,pop 4W,1,software,0,,page-faults:u_per_op,5,0.0162964,0.0162659,0.0163879
+B7-356,B7,mpmc_ring,mix,4,0,32768,4096,1,8,unpinned,"-1,-1,-1,-1",2H,mix 4W,1,software,0,,page-faults:u_per_op,5,0.003952,0.0039215,0.0040588
+B7-357,B7,cached_spsc,transfer,1,1,32768,4096,64,8,single,"0,0",2H,burst 64,1,software,0,,page-faults:u_per_op,5,0.0045624,0.0045624,0.0045929
+B7-358,B7,cached_spsc,transfer,1,1,32768,4096,64,8,smt,"0,1",2H,burst 64,1,software,0,,page-faults:u_per_op,5,0.0045929,0.0045624,0.0046387
+B7-359,B7,cached_spsc,transfer,1,1,32768,4096,64,8,physical,"0,2",2H,burst 64,1,software,0,,page-faults:u_per_op,5,0.0045929,0.0045471,0.0046082
+B7-360,B7,cached_spsc,transfer,1,1,32768,4096,64,8,unpinned,"-1,-1",2H,burst 64,1,software,0,,page-faults:u_per_op,5,0.0036926,0.0036774,0.0037079
